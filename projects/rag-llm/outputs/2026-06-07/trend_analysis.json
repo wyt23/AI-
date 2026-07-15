@@ -1,0 +1,98 @@
+{
+  "category_trend": {
+    "2024": {
+      "Time Series Analysis": 1,
+      "General-purpose RAG": 5
+    },
+    "2025": {
+      "Recommendation Systems": 6,
+      "General-purpose RAG": 23,
+      "Time Series Analysis": 1,
+      "Question Answering": 8,
+      "Scientific & Biomedical": 3,
+      "Dialogue & Conversational AI": 1,
+      "Legal & Financial": 1,
+      "Multi-modal RAG": 2
+    },
+    "2026": {
+      "Legal & Financial": 11,
+      "Question Answering": 17,
+      "Recommendation Systems": 1,
+      "General-purpose RAG": 29,
+      "Scientific & Biomedical": 14,
+      "Multi-modal RAG": 7,
+      "Time Series Analysis": 3,
+      "Code Generation": 1,
+      "Dialogue & Conversational AI": 4,
+      "Tabular & Structured Data": 2,
+      "Other": 1
+    }
+  },
+  "innovation_distribution": {
+    "架构创新": 54,
+    "检索模块创新": 52,
+    "索引与知识库组织创新": 47,
+    "应用领域拓展创新": 44,
+    "测评与基准创新": 42,
+    "交互与Agent协同创新": 38,
+    "鲁棒性与可靠性创新": 35,
+    "效率与可扩展性创新": 28,
+    "训练/微调范式创新": 22,
+    "推理/解码策略创新": 15,
+    "多模态RAG创新": 10,
+    "生成模块创新": 4
+  },
+  "summary": {
+    "total_papers": 141,
+    "years": [
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "yearly_total": {
+      "2024": 6,
+      "2025": 45,
+      "2026": 90
+    },
+    "dominant_categories": {
+      "2024": [
+        {
+          "category": "General-purpose RAG",
+          "count": 5
+        },
+        {
+          "category": "Time Series Analysis",
+          "count": 1
+        }
+      ],
+      "2025": [
+        {
+          "category": "General-purpose RAG",
+          "count": 23
+        },
+        {
+          "category": "Question Answering",
+          "count": 8
+        },
+        {
+          "category": "Recommendation Systems",
+          "count": 6
+        }
+      ],
+      "2026": [
+        {
+          "category": "General-purpose RAG",
+          "count": 29
+        },
+        {
+          "category": "Question Answering",
+          "count": 17
+        },
+        {
+          "category": "Scientific & Biomedical",
+          "count": 14
+        }
+      ]
+    }
+  }
+}

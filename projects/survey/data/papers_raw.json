@@ -1,0 +1,967 @@
+[
+  {
+    "arxiv_id": "2606.01621v1",
+    "title": "Goal2Pixel: Grounding Goals to Pixels for Vision-Language Navigation",
+    "abstract": "Vision-language models (VLMs) have become a common foundation for vision-and-language navigation in continuous environments (VLN-CE). Yet most VLM-based methods cast navigation as low-level action prediction, an interface that is ambiguous, tied to short-horizon motion primitives, and inefficient due to repeated VLM querying. We propose Goal2Pixel, a pure pixel-based paradigm that reformulates VLN-CE as navigable pixel grounding. Rather than predicting actions, Goal2Pixel uses the image plane as a unified spatial interface between VLM reasoning and robot motion: the model predicts a visible navigable pixel to the agent, which is back-projected into a 3D waypoint for forward navigation. For non-forward actions, we append auxiliary directive regions to the image plane, where the left/right/bottom regions are interpreted as turning left, turning right, and stopping, respectively. To enable long-horizon navigation, we propose a visibility-aware keyframe memory for compact and informative history representation. To adapt pretrained VLMs to navigable pixel grounding, we introduce semantic embeddings and coordinate-aware auxiliary losses. Goal2Pixel achieves competitive state-of-the-art performance while requiring fewer VLM inference calls than prior methods. On R2R-CE Val-Unseen it achieves 54.1% SR and 52.5% SPL with just 7.75 VLM calls per episode, 6x fewer than the 46.62 required by direct action prediction at 32.9% SR. The same trend holds on RxR-CE.Project Page: https://baobao0926.github.io/Goal2Pixel/.",
+    "authors": [
+      "Muyi Bao",
+      "Yuxin Cai",
+      "Hang Xu",
+      "Zongtai Li",
+      "Jinxi He",
+      "Jingfan Tang",
+      "Chen Lv",
+      "Ji Zhang",
+      "Yaqi Xie",
+      "Wenshan Wang"
+    ],
+    "published": "2026-06-01T03:12:58+00:00",
+    "updated": "2026-06-01T03:12:58+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2606.01621v1",
+    "comment": "8 pages",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.01565v1",
+    "title": "Hierarchical Semantic-Augmented Navigation: Optimal Transport and Graph-Driven Reasoning for Vision-Language Navigation",
+    "abstract": "Vision-Language Navigation in Continuous Environments (VLN-CE) poses a formidable challenge for autonomous agents, requiring seamless integration of natural language instructions and visual observations to navigate complex 3D indoor spaces. Existing approaches often falter in long-horizon tasks due to limited scene understanding, inefficient planning, and lack of robust decision-making frameworks. We introduce the \\textbf{Hierarchical Semantic-Augmented Navigation (HSAN)} framework, a groundbreaking approach that redefines VLN-CE through three synergistic innovations. First, HSAN constructs a dynamic hierarchical semantic scene graph, leveraging vision-language models to capture multi-level environmental representations, from objects to regions to zones, enabling nuanced spatial reasoning. Second, it employs an optimal transport-based topological planner, grounded in Kantorovich's duality, to select long-term goals by balancing semantic relevance and spatial accessibility with theoretical guarantees of optimality. Third, a graph-aware reinforcement learning policy ensures precise low-level control, navigating subgoals while robustly avoiding obstacles. By integrating spectral graph theory, optimal transport, and advanced multi-modal learning, HSAN addresses the shortcomings of static maps and heuristic planners prevalent in prior work. Extensive experiments on multiple challenging VLN-CE datasets demonstrate that HSAN achieves state-of-the-art performance, with significant improvements in navigation success and generalization to unseen environments.",
+    "authors": [
+      "Xiang Fang",
+      "Wanlong Fang",
+      "Changshuo Wang"
+    ],
+    "published": "2026-06-01T02:11:01+00:00",
+    "updated": "2026-06-01T02:11:01+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2606.01565v1",
+    "comment": "Published in NeurIPS 2025, address some typos",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.31121v1",
+    "title": "TARIC: Memory-Augmented Traversability-Aware Outdoor VLN under Interrupted Semantic Cues",
+    "abstract": "Outdoor vision-language navigation (VLN) in long-range, open-world environments is frequently disrupted by semantic-cue interruptions, where informative goal cues become sparse, occluded, or leave the field of view. Once such cues disappear, agents enter a cue-free phase and often degrade into backtracking, oscillatory headings, or aimless exploration. While memory-based methods attempt to bridge these gaps, they often fail under traversability-driven detours: the remembered cue direction may be infeasible, forcing detours that prolong cue-free phases and gradually render robot-centric cues stale and implicit histories blurred. This makes traversability a stability condition for maintaining goal-directed guidance, rather than merely a local safety concern.   We propose a unified outdoor VLN framework that survives semantic-cue interruptions by maintaining traversability-consistent executable guidance throughout prolonged cue-free phases. Specifically, our method extracts semantic bearings from visibility-gated goal or exploration cues and grounds them into executable headings using a real-time near-field traversability profile, providing goal-consistent feasible guidance beyond reject-only safety filtering. To prevent guidance degradation during detours, we lift intermittent 2D evidence into a world-aligned 3D cue memory with an uncertainty-aware readout mechanism, ensuring guidance remains continuously reachable and stable as the robot moves.   We evaluate the framework on quadrupedal and wheeled platforms over 600--1000 m routes. Our method improves simulation success rate by over 10 percentage points over the strongest baseline and achieves a real-world success rate of 40%, compared to 17.5% for the strongest baseline, with substantially higher robustness during prolonged cue-free intervals.",
+    "authors": [
+      "Tianle Zeng",
+      "Hanjing Ye",
+      "Jianwei Peng",
+      "Jingwen Yu",
+      "Hanxuan Chen",
+      "Hong Zhang"
+    ],
+    "published": "2026-05-29T10:30:36+00:00",
+    "updated": "2026-05-29T10:30:36+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2605.31121v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.28237v1",
+    "title": "POINav: Benchmarking and Enhancing Final-Meters Arrival in Real-World Vision-Language Navigation",
+    "abstract": "Real-world navigation is fundamentally driven by Points of Interest (POIs), yet reaching a precise POI remains a critical \"final-meters\" challenge. Existing Vision-Language Navigation (VLN) benchmarks of POI-goal navigation often suffer from coarse granularity or significant sim-to-real gaps due to generated scene. To bridge this gap, we present POINav-Bench, the first benchmark designed for closed-loop evaluation of real-world POI-goal navigation. It comprises 11 commercial areas reconstructed from real-world captures using 3D Gaussian Splatting (3DGS), covering 126,398 $m^{2}$ in total and spanning 163 distinct POIs. With traversability-aware annotations and reference trajectories, POINav-Bench enables high-fidelity evaluation of navigation agents in realistic, POI-rich real-world environments. Building on this, we propose the POINav Brain-Action Framework where a Brain module performs POI-grounded reasoning to guide an Action module in predicting continuous waypoints for real-world execution. We further curate the POINav-Dataset, containing 70K real-world signage-entrance pairs. Experiments show that our framework provides a viable path toward refining real-world POI-goal navigation.",
+    "authors": [
+      "Ruiyan Gong",
+      "Meisheng Zhang",
+      "Yuxiang Zhao",
+      "Mingchao Sun",
+      "Yanfen Shen",
+      "Zedong Chu",
+      "Zhining Gu",
+      "Wei Guo",
+      "Xiaolong Cheng",
+      "Qiming Li",
+      "Kangning Niu",
+      "Yanqing Zhu",
+      "Xiaolong Wu",
+      "Tianlun Li",
+      "Mu Xu"
+    ],
+    "published": "2026-05-27T09:50:16+00:00",
+    "updated": "2026-05-27T09:50:16+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2605.28237v1",
+    "comment": "25 pages, 9 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.26503v1",
+    "title": "Uncertainty-Aware Gaussian Map for Vision-Language Navigation",
+    "abstract": "Vision-Language Navigation (VLN) requires an agent to navigate 3D environments following natural language instructions. During navigation, existing agents commonly encounter perceptual uncertainty, such as insufficient evidence for reliable grounding or ambiguity in interpreting spatial cues, yet they typically ignore such information when predicting actions. In this work, we explicitly model three forms of perceptual uncertainty (i.e., geometric, semantic, and appearance uncertainty) and integrate them into the agent's observation space to enable informed decision-making. Concretely, our agent first constructs a Semantic Gaussian Map (SGM), composed of differentiable 3D Gaussian primitives initialized from panoramic observations, that encodes both the geometric structure and semantic content of the environment. On top of SGM, geometric uncertainty is estimated through variational perturbations of Gaussian position and scale to assess structural reliability; semantic uncertainty is captured by perturbing Gaussian semantic attributes to reveal ambiguous interpretations; and appearance uncertainty is characterized by Fisher Information, which measures the sensitivity of rendered observations to Gaussian-level variations. These uncertainties are incorporated into SGM, extending it into a unified 3D Value Map, which grounds them as affordances and constraints that support reliable navigation. Comprehensive evaluations across multiple VLN benchmarks show the effectiveness of our agent.",
+    "authors": [
+      "Jianzhe Gao",
+      "Rui Liu",
+      "Yuxuan Xu",
+      "Tongtong Cao",
+      "Yingxue Zhang",
+      "Zhanguang Zhang",
+      "Sida Peng",
+      "Yi Yang",
+      "Wenguan Wang"
+    ],
+    "published": "2026-05-26T03:33:47+00:00",
+    "updated": "2026-05-26T03:33:47+00:00",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2605.26503v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.26500v1",
+    "title": "3D Gaussian Map with Open-Set Semantic Grouping for Vision-Language Navigation",
+    "abstract": "Vision-language navigation (VLN) requires an agent to traverse complex 3D environments based on natural language instructions, necessitating a thorough scene understanding. While existing works equip agents with various scene representations to enhance spatial awareness, they often neglect the complex 3D geometry and rich semantics in VLN scenarios, limiting the ability to generalize across diverse and unseen environments. To address these challenges, this work proposes a 3D Gaussian Map that represents the environment as a set of differentiable 3D Gaussians and accordingly develops a navigation strategy for VLN. Specifically, Egocentric Scene Map is constructed online by initializing 3D Gaussians from sparse pseudo-lidar point clouds, providing informative geometric priors for scene understanding. Each Gaussian primitive is further enriched through Open-Set Semantic Grouping operation, which groups 3D Gaussians based on their membership in object instances or stuff categories within the open world, resulting in a unified 3D Gaussian Map. Building on this map, Multi-Level Action Prediction strategy, which combines spatial-semantic cues at multiple granularities, is designed to assist agents in decision-making. Extensive experiments conducted on three public benchmarks (i.e., R2R, R4R, and REVERIE) validate the effectiveness of our method.",
+    "authors": [
+      "Jianzhe Gao",
+      "Rui Liu",
+      "Wenguan Wang"
+    ],
+    "published": "2026-05-26T03:25:49+00:00",
+    "updated": "2026-05-26T03:25:49+00:00",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2605.26500v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.00095v1",
+    "title": "Bridging the 2D-3D Gap: A Hierarchical Semantic-Geometric Map for Vision Language Navigation",
+    "abstract": "Vision-Language Navigation (VLN) enables embodied agents to reach target locations in unseen environments by following language instructions. Despite recent progress with vision-language models (VLMs), a critical semantic-geometric gap remains: while VLMs excel at language and 2D visual understanding, they struggle with 3D spatial reasoning and fail to capture the causal dynamics between actions and spatial transitions, resulting in unreliable navigation, particularly in zero-shot settings. To bridge this gap, we propose a Hierarchical Semantic-Geometric Map (HSGM) that transforms 3D geometric information into a structured representation compatible with VLMs, effectively linking them to the physical world. Specifically, HSGM is represented as a multi-channel top-down map organized into three levels: (1) geometric level that records navigable regions and obstacles, (2) semantic level that represents objects and their relations, and (3) decision level that supports high-level task reasoning and goal selection. During navigation, the VLM acts as a high-level semantic planner, interpreting the spatial layout encoded in the HSGM to select geometrically valid waypoints, while low-level, collision-free movements between waypoints are executed by a classical path-planning algorithm, fully decoupling semantic reasoning from action execution. Additionally, complex instructions are decomposed into subtasks to alleviate the problem of progress forgetting or hallucinating in long-horizon navigation. Extensive experiments on R2R-CE and RxR-CE benchmarks demonstrate that our zero-shot framework achieves state-of-the-art performance and even outperforms several supervised methods. Code is available at https://github.com/Teacher-Tom/HSGM_public.",
+    "authors": [
+      "Kailing Li",
+      "Tianwen Qian",
+      "Lijin Yang",
+      "Yuqian Fu",
+      "Jingyu Gong",
+      "Xiaoling Wang",
+      "Liang He"
+    ],
+    "published": "2026-05-25T08:53:21+00:00",
+    "updated": "2026-05-25T08:53:21+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2606.00095v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.23257v1",
+    "title": "Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation",
+    "abstract": "Navigating under non-stationary environment shifts poses a critical challenge for a Vision-and-Language Navigation (VLN) agent deployed in the wild. Yet, existing Test-Time Adaptation (TTA) methods for VLN largely treat online adaptation as transient, isolated updates, leading to catastrophic forgetting and negative transfer. To overcome these issues, we propose Inter-Domain BridgE with Historical Assets (IDEA), a novel TTA framework that transforms adaptation into the accumulation and composition of assets. Specifically, IDEA introduces soft prompts optimized via a Fisher-guided weighting scheme to capture the transferable knowledge. These optimized prompts are then augmented with domain coordinates to form a dynamic asset library. Leveraging this library, IDEA constructs a cross-domain bridge by projecting the target domain onto the convex hull of historical knowledge. These designs form a complementary loop: the evolving library underpins bridge construction, while the bridge provides superior initialization to accelerate asset optimization. Extensive experiments across REVERIE, R2R, and R2R-CE benchmarks demonstrate the consistent superiority of IDEA over existing methods, showcasing its ability to enable training-free adaptation via asset sharing.",
+    "authors": [
+      "Zixuan Hu",
+      "Xuantuo Huang",
+      "Yancheng Li",
+      "Yichun Hu",
+      "Shengyong Xu",
+      "Ling-Yu Duan"
+    ],
+    "published": "2026-05-22T05:59:36+00:00",
+    "updated": "2026-05-22T05:59:36+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2605.23257v1",
+    "comment": "Accepted by ICML 2026",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.22816v1",
+    "title": "AwareVLN: Reasoning with Self-awareness for Vision-Language Navigation",
+    "abstract": "Vision-and-Language Navigation (VLN) requires an agent to ground language instructions to its own movement within a visual environment. While state-of-the-art methods leverage the reasoning capabilities of Vision-Language Models (VLMs) for end-to-end action prediction, they often lack an explicit and explainable understanding of the relationships between the agent, the instruction, and the scene. Conversely, explicitly building a scene map for heuristic planning is intuitively appealing but relies on additional 3D sensors and hinders large-scale vision-language pre-training. To bridge this gap, we propose AwareVLN, a novel framework that equips the navigation model with a self-aware reasoning mechanism, enabling it to understand the agent's state and task progress in a fully end-to-end and data-driven manner. Our approach features two key innovations: (1) a structural reasoning module that fosters spatial and task-oriented self-awareness, and (2) an automatic data engine with progress division for effective training. Extensive experiments on various datasets in Habitat simulator show our AwareVLN significantly outperforms previous state-of-the-art vision-language navigation methods. Project page: https://gwxuan.github.io/AwareVLN/.",
+    "authors": [
+      "Wenxuan Guo",
+      "Xiuwei Xu",
+      "Yichen Liu",
+      "Xiangyu Li",
+      "Hang Yin",
+      "Huangxing Chen",
+      "Wenzhao Zheng",
+      "Jianjiang Feng",
+      "Jie Zhou",
+      "Jiwen Lu"
+    ],
+    "published": "2026-05-21T17:58:26+00:00",
+    "updated": "2026-05-21T17:58:26+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2605.22816v1",
+    "comment": "Accepted to CVPR 2026. Project page: https://gwxuan.github.io/AwareVLN/",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.22036v1",
+    "title": "GA-VLN: Geometry-Aware BEV Representation for Efficient Vision-Language Navigation",
+    "abstract": "Despite significant progress in Vision-Language Navigation (VLN), existing approaches still rely on dense RGB videos that produce excessive patch tokens and lack explicit spatial structure, resulting in substantial computational overhead and limited spatial reasoning. To address these issues, we introduce the Geometry-Aware BEV (GA-BEV) - a compact, 3D-grounded feature representation that integrates both explicit and implicit geometric cues into multimodal large language model (MLLM) - based navigation systems. We construct BEV spatial maps from RGB-D inputs by projecting visual features into 3D space and aggregating them into an agent-centric layout that preserves geometric consistency while reducing token redundancy. To further enrich geometric understanding, we incorporate features from a pretrained 3D foundation model into the BEV space, injecting structural priors learned from large-scale 3D reconstruction tasks. Together, these complementary cues - explicit depth-based projection and implicit learned priors - yield compact yet spatially expressive representations that substantially improve navigation efficiency and performance. Experiments show that our method achieves state-of-the-art results using only navigation data, without DAgger augmentation or mixed VQA training, demonstrating the robustness and data efficiency of the proposed GA-VLN framework.",
+    "authors": [
+      "Jiahao Yang",
+      "Zihan Wang",
+      "Xiangyang Li",
+      "Xing Zhu",
+      "Yujun Shen",
+      "Yinghao Xu",
+      "Shuqiang Jiang"
+    ],
+    "published": "2026-05-21T06:20:17+00:00",
+    "updated": "2026-05-21T06:20:17+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2605.22036v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.15964v1",
+    "title": "WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation",
+    "abstract": "Aerial vision-language navigation (VLN) requires agents to follow natural-language instructions through closed-loop perception and action in 3D environments. We argue that aerial VLN can be formulated as a prediction-driven world-action problem: the agent should anticipate latent world evolution and act according to the predicted consequences. To this end, we propose WorldVLN, the first autoregressive world action model for aerial VLN. Unlike full-sequence video-generation world models that generate an entire visual clip, WorldVLN adapts a latent autoregressive video backbone to predict short-horizon world-state transitions and directly decodes them into executable waypoint actions. After each action segment is executed, newly received observations are encoded back into the autoregressive context, enabling closed-loop world-action prediction. We further introduce a two-stage training framework that first grounds the video prior in instruction-conditioned navigation dynamics and then develops Action-aware GRPO, the first reinforcement learning method tailored to autoregressive WAMs, to optimize waypoint decisions through their downstream rollout consequences. On public outdoor and indoor benchmarks, WorldVLN consistently outperforms existing Vision-Language-Action baselines with 12\\%+ success-rate gains and larger advantages on challenging cases. It further transfers zero-shot to real drone deployment, suggesting that the proposed WorldVLN offers a promising route for spatial action tasks. Demos and code are available at https://embodiedcity.github.io/WorldVLN/.",
+    "authors": [
+      "Baining Zhao",
+      "Jiacheng Xu",
+      "Weicheng Feng",
+      "Xin Zhang",
+      "Zhaolu Wang",
+      "Haoyang Wang",
+      "Shilong Ji",
+      "Ziyou Wang",
+      "Jianjie Fang",
+      "Zhiheng Zheng",
+      "Weichen Zhang",
+      "Yu Shang",
+      "Wei Wu",
+      "Chen Gao",
+      "Xinlei Chen",
+      "Yong Li"
+    ],
+    "published": "2026-05-15T13:55:39+00:00",
+    "updated": "2026-05-15T13:55:39+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2605.15964v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.10376v1",
+    "title": "SleepWalk: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation",
+    "abstract": "Vision-Language Models (VLMs) have advanced rapidly in multimodal perception and language understanding, yet it remains unclear whether they can reliably ground language into spatially coherent, plausibly executable actions in 3D digital environments. We introduce SleepWalk, a benchmark for evaluating instruction-grounded trajectory prediction in single-scene 3D worlds generated from textual scene descriptions and filtered for navigability. Unlike prior navigation benchmarks centered on long-range exploration across rooms, SleepWalk targets localized, interaction-centric embodied reasoning: given rendered visual observations and a natural-language instruction, a model must predict a trajectory that respects scene geometry, avoids collisions, and terminates at an action-compatible location. The benchmark covers diverse indoor and outdoor environments and organizes tasks into three tiers of spatial and temporal difficulty, enabling fine-grained analysis of grounding under increasing compositional complexity. Using a standardized pointwise judge-based evaluation protocol, we evaluate three frontier VLMs on 2,472 curated 3D environments with nine instructions per scene. Results reveal systematic failures in grounded spatial reasoning, especially under occlusion, interaction constraints, and multi-step instructions: performance drops as the difficulty level of the tasks increase. In general, current VLMs can somewhat produce trajectories that are simultaneously spatially coherent, plausibly executable, and aligned with intended actions. By exposing failures in a controlled yet scalable setting, SleepWalk provides a critical benchmark for advancing grounded multimodal reasoning, embodied planning, vision-language navigation, and action-capable agents in 3D environments.",
+    "authors": [
+      "Niyati Rawal",
+      "Sushant Ravva",
+      "Shah Alam Abir",
+      "Saksham Jain",
+      "Aman Chadha",
+      "Vinija Jain",
+      "Suranjana Trivedy",
+      "Amitava Das"
+    ],
+    "published": "2026-05-11T11:20:14+00:00",
+    "updated": "2026-05-11T11:20:14+00:00",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2605.10376v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.09053v1",
+    "title": "LCGNav: Local Candidate-Aware Geometric Enhancement for General Topological Planning in Vision-Language Navigation",
+    "abstract": "Online topological planning has become an effective paradigm for Vision-Language Navigation in Continuous Environments (VLN-CE), but existing methods still suffer from two limitations: redundant local depth information and weakened focus on current frontier candidates as the topological graph grows. To address this, we propose LCGNav, a modular local geometric enhancement framework for topological VLN. LCGNav explicitly converts candidate depth views into 3D point clouds and applies physical truncation based on the agent's reachable range, enabling more compact local geometric modeling. It further introduces a dimension-preserving local fusion strategy with transient state degradation, so that geometric enhancement is applied only to the currently relevant ghost nodes without changing the original planner interface. Experiments on R2R-CE and RxR-CE show that LCGNav serves as an effective cross-architecture enhancement module, consistently improving multiple key metrics of representative online topological baselines with low additional training cost. When integrated with ETP-R1, LCGNav achieves the best performance among the compared online topological methods on the val-unseen splits of the R2R-CE and RxR-CE benchmarks. The code is available at https://github.com/shannanshouyin/LCGNav.",
+    "authors": [
+      "Jiankun Peng",
+      "Jianyuan Guo",
+      "Yiguang Yang",
+      "Yue Liu",
+      "Jiashuang Yan",
+      "Ying Xu"
+    ],
+    "published": "2026-05-09T16:56:38+00:00",
+    "updated": "2026-05-09T16:56:38+00:00",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2605.09053v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.06317v3",
+    "title": "NavOne: One-Step Global Planning for Vision-Language Navigation on Top-Down Maps",
+    "abstract": "Existing Vision-Language Navigation (VLN) methods typically adopt an egocentric, step-by-step paradigm, which struggles with error accumulation and limits efficiency. While recent approaches attempt to leverage pre-built environment maps, they often rely on incrementally updating memory graphs or scoring discrete path proposals, which restricts continuous spatial reasoning and creates discrete bottlenecks. We propose Top-Down VLN (TD-VLN), reformulating navigation as a one-step global path planning problem on pre-built top-down maps, supported by our newly constructed R2R-TopDown dataset. To solve this, we introduce NavOne, a unified framework that directly predicts dense path probabilities over multi-modal maps in a single end-to-end forward pass. NavOne features a Top-Down Map Fuser for joint multi-modal map representation, and extends Attention Residuals for spatial-aware depth mixing. Extensive experiments on R2R-TopDown show that NavOne achieves state-of-the-art performance among map-based VLN methods, with a planning-stage speedup of 8x over existing map-based baselines and 80x over egocentric methods, enabling highly efficient global navigation.",
+    "authors": [
+      "Dijia Zhan",
+      "Jinyi Li",
+      "Chenxi Zheng",
+      "Shaoyu Huang",
+      "Yong Li",
+      "Jie Tang",
+      "Xuemiao Xu"
+    ],
+    "published": "2026-05-07T14:16:58+00:00",
+    "updated": "2026-05-18T13:04:50+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2605.06317v3",
+    "comment": "10 pages, 7 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.27620v1",
+    "title": "SpaAct: Spatially-Activated Transition Learning with Curriculum Adaptation for Vision-Language Navigation",
+    "abstract": "Vision-and-Language Navigation (VLN) aims to enable an embodied agent to follow natural-language instructions and navigate to a target location in unseen 3D environments. We argue that adapting VLMs to VLN requires endowing them with two complementary capabilities for acquiring such awareness, namely backward action reasoning (why) and forward transition prediction~(how). Based on this insight, we propose SpaAct, a simple yet effective training framework that activates the dynamic spatial awareness in VLMs. Specifically, SpaAct introduces two spatial activation tasks: Action Retrospection, which asks the model to infer the executed action sequence from visual transitions, and Future Frame Selection, which forces the model to predict the visual transitions conditioned on history and action. These two objectives provide lightweight supervision on both backward action reasoning and forward transition prediction, encouraging the model to build dynamic spatial awareness in a VLM-friendly way. To further stabilize adaptation, we design TriPA, a Tri-factor Progressive Adaptive curriculum learning method that organizes training samples from easy to hard, allowing the model to gradually acquire navigation skills from basic locomotion to long-horizon reasoning. Experiments on standard VLN-CE benchmarks show that SpaAct consistently improves VLM-based navigation and achieves state-of-the-art performance. We will release the code and models to support future research.",
+    "authors": [
+      "Pengna Li",
+      "Kangyi Wu",
+      "Shaoqing Xu",
+      "Fang Li",
+      "Hanbing Li",
+      "Lin Zhao",
+      "Kailin Lyu",
+      "Long Chen",
+      "Zhi-Xin Yang",
+      "Nanning Zheng"
+    ],
+    "published": "2026-04-30T09:09:40+00:00",
+    "updated": "2026-04-30T09:09:40+00:00",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2604.27620v1",
+    "comment": "Submmited to ACM MM 2026",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.27578v1",
+    "title": "World2Minecraft: Occupancy-Driven Simulated Scenes Construction",
+    "abstract": "Embodied intelligence requires high-fidelity simulation environments to support perception and decision-making, yet existing platforms often suffer from data contamination and limited flexibility. To mitigate this, we propose World2Minecraft to convert real-world scenes into structured Minecraft environments based on 3D semantic occupancy prediction. In the reconstructed scenes, we can effortlessly perform downstream tasks such as Vision-Language Navigation(VLN). However, we observe that reconstruction quality heavily depends on accurate occupancy prediction, which remains limited by data scarcity and poor generalization in existing models. We introduce a low-cost, automated, and scalable data acquisition pipeline for creating customized occupancy datasets, and demonstrate its effectiveness through MinecraftOcc, a large-scale dataset featuring 100,165 images from 156 richly detailed indoor scenes. Extensive experiments show that our dataset provides a critical complement to existing datasets and poses a significant challenge to current SOTA methods. These findings contribute to improving occupancy prediction and highlight the value of World2Minecraft in providing a customizable and editable platform for personalized embodied AI research. Project page:https://world2minecraft.github.io/.",
+    "authors": [
+      "Lechao Zhang",
+      "Haoran Xu",
+      "Jingyu Gong",
+      "Xuhong Wang",
+      "Yuan Xie",
+      "Xin Tan"
+    ],
+    "published": "2026-04-30T08:30:25+00:00",
+    "updated": "2026-04-30T08:30:25+00:00",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2604.27578v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.25161v1",
+    "title": "Where Did It Go Wrong? Capability-Oriented Failure Attribution for Vision-and-Language Navigation Agents",
+    "abstract": "Embodied agents in safety-critical applications such as Vision-Language Navigation (VLN) rely on multiple interdependent capabilities (e.g., perception, memory, planning, decision), making failures difficult to localize and attribute. Existing testing methods are largely system-level and provide limited insight into which capability deficiencies cause task failures. We propose a capability-oriented testing approach that enables failure detection and attribution by combining (1) adaptive test case generation via seed selection and mutation, (2) capability oracles for identifying capability-specific errors, and (3) a feedback mechanism that attributes failures to capabilities and guides further test generation. Experiments show that our method discovers more failure cases and more accurately pinpoints capability-level deficiencies than state-of-the-art baselines, providing more interpretable and actionable guidance for improving embodied agents.",
+    "authors": [
+      "Jianming Chen",
+      "Yawen Wang",
+      "Junjie Wang",
+      "Xiaofei Xie",
+      "Shoubin Li",
+      "Qing Wang",
+      "Fanjiang Xu"
+    ],
+    "published": "2026-04-28T03:08:48+00:00",
+    "updated": "2026-04-28T03:08:48+00:00",
+    "categories": [
+      "cs.MA",
+      "cs.AI"
+    ],
+    "primary_category": "cs.MA",
+    "pdf_url": "https://arxiv.org/pdf/2604.25161v1",
+    "comment": null,
+    "journal_ref": "ACL 2026",
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.17473v3",
+    "title": "Dual-Anchoring: Addressing State Drift in Vision-Language Navigation",
+    "abstract": "Vision-Language Navigation(VLN) requires an agent to navigate through 3D environments by following natural language instructions. While recent Video Large Language Models(Video-LLMs) have largely advanced VLN, they remain highly susceptible to State Drift in long scenarios. In these cases, the agent's internal state drifts away from the true task execution state, leading to aimless wandering and failure to execute essential maneuvers in the instruction. We attribute this failure to two distinct cognitive deficits: Progress Drift, where the agent fails to distinguish completed sub-goals from remaining ones, and Memory Drift, where the agent's history representations degrade, making it lose track of visited landmarks. In this paper, we propose a Dual-Anchoring Framework that explicitly anchors the instruction progress and history representations. First, to address progress drift, we introduce Instruction Progress Anchoring, which supervises the agent to generate structured text tokens that delineate completed versus remaining sub-goals. Second, to mitigate memory drift, we propose Memory Landmark Anchoring, which utilizes a Landmark-Centric World Model to retrospectively predict object-centric embeddings extracted by the Segment Anything Model, compelling the agent to explicitly verify past observations and preserve distinct representations of visited landmarks. Facilitating this framework, we curate two extensive datasets: 3.6 million samples with explicit progress descriptions, and 937k grounded landmark data for retrospective verification. Extensive experiments in both simulation and real-world environments demonstrate the superiority of our method, achieving a 15.2% improvement in Success Rate and a remarkable 24.7% gain on long-horizon trajectories. To facilitate further research, we will release our code, data generation pipelines, and the collected datasets.",
+    "authors": [
+      "Kangyi Wu",
+      "Pengna Li",
+      "Kailin Lyu",
+      "Xi Lin",
+      "Lin Zhao",
+      "Qingrong He",
+      "Jinjun Wang",
+      "Jianyi Liu"
+    ],
+    "published": "2026-04-19T15:03:38+00:00",
+    "updated": "2026-05-31T08:36:04+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2604.17473v3",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.16298v1",
+    "title": "FineCog-Nav: Integrating Fine-grained Cognitive Modules for Zero-shot Multimodal UAV Navigation",
+    "abstract": "UAV vision-language navigation (VLN) requires an agent to navigate complex 3D environments from an egocentric perspective while following ambiguous multi-step instructions over long horizons. Existing zero-shot methods remain limited, as they often rely on large base models, generic prompts, and loosely coordinated modules. In this work, we propose FineCog-Nav, a top-down framework inspired by human cognition that organizes navigation into fine-grained modules for language processing, perception, attention, memory, imagination, reasoning, and decision-making. Each module is driven by a moderate-sized foundation model with role-specific prompts and structured input-output protocols, enabling effective collaboration and improved interpretability. To support fine-grained evaluation, we construct AerialVLN-Fine, a curated benchmark of 300 trajectories derived from AerialVLN, with sentence-level instruction-trajectory alignment and refined instructions containing explicit visual endpoints and landmark references. Experiments show that FineCog-Nav consistently outperforms zero-shot baselines in instruction adherence, long-horizon planning, and generalization to unseen environments. These results suggest the effectiveness of fine-grained cognitive modularization for zero-shot aerial navigation. Project page: https://smartdianlab.github.io/projects-FineCogNav.",
+    "authors": [
+      "Dian Shao",
+      "Zhengzheng Xu",
+      "Peiyang Wang",
+      "Like Liu",
+      "Yule Wang",
+      "Jieqi Shi",
+      "Jing Huo"
+    ],
+    "published": "2026-04-17T17:59:48+00:00",
+    "updated": "2026-04-17T17:59:48+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2604.16298v1",
+    "comment": "Accepted by CVPR 2026 Findings",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.07957v1",
+    "title": "WorldMAP: Bootstrapping Vision-Language Navigation Trajectory Prediction with Generative World Models",
+    "abstract": "Vision-language models (VLMs) and generative world models are opening new opportunities for embodied navigation. VLMs are increasingly used as direct planners or trajectory predictors, while world models support look-ahead reasoning by imagining future views. Yet predicting a reliable trajectory from a single egocentric observation remains challenging. Current VLMs often generate unstable trajectories, and world models, though able to synthesize plausible futures, do not directly provide the grounded signals needed for navigation learning. This raises a central question: how can generated futures be turned into supervision for grounded trajectory prediction? We present WorldMAP, a teacher--student framework that converts world-model-generated futures into persistent semantic-spatial structure and planning-derived supervision. Its world-model-driven teacher builds semantic-spatial memory from generated videos, grounds task-relevant targets and obstacles, and produces trajectory pseudo-labels through explicit planning. A lightweight student with a multi-hypothesis trajectory head is then trained to predict navigation trajectories directly from vision-language inputs. On Target-Bench, WorldMAP achieves the best ADE and FDE among compared methods, reducing ADE by 18.0% and FDE by 42.1% relative to the best competing baseline, while lifting a small open-source VLM to DTW performance competitive with proprietary models. More broadly, the results suggest that, in embodied navigation, the value of world models may lie less in supplying action-ready imagined evidence than in synthesizing structured supervision for navigation learning.",
+    "authors": [
+      "Hongjin Chen",
+      "Shangyun Jiang",
+      "Tonghua Su",
+      "Chen Gao",
+      "Xinlei Chen",
+      "Yong Li",
+      "Zhibo Chen"
+    ],
+    "published": "2026-04-09T08:21:58+00:00",
+    "updated": "2026-04-09T08:21:58+00:00",
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2604.07957v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.04664v1",
+    "title": "ROSClaw: A Hierarchical Semantic-Physical Framework for Heterogeneous Multi-Agent Collaboration",
+    "abstract": "The integration of large language models (LLMs) with embodied agents has improved high-level reasoning capabilities; however, a critical gap remains between semantic understanding and physical execution. While vision-language-action (VLA) and vision-language-navigation (VLN) systems enable robots to perform manipulation and navigation tasks from natural language instructions, they still struggle with long-horizon sequential and temporally structured tasks. Existing frameworks typically adopt modular pipelines for data collection, skill training, and policy deployment, resulting in high costs in experimental validation and policy optimization. To address these limitations, we propose ROSClaw, an agent framework for heterogeneous robots that integrates policy learning and task execution within a unified vision-language model (VLM) controller. The framework leverages e-URDF representations of heterogeneous robots as physical constraints to construct a sim-to-real topological mapping, enabling real-time access to the physical states of both simulated and real-world agents. We further incorporate a data collection and state accumulation mechanism that stores robot states, multimodal observations, and execution trajectories during real-world execution, enabling subsequent iterative policy optimization. During deployment, a unified agent maintains semantic continuity between reasoning and execution, and dynamically assigns task-specific control to different agents, thereby improving robustness in multi-policy execution. By establishing an autonomous closed-loop framework, ROSClaw minimizes the reliance on robot-specific development workflows. The framework supports hardware-level validation, automated generation of SDK-level control programs, and tool-based execution, enabling rapid cross-platform transfer and continual improvement of robotic skills. Ours project page: https://www.rosclaw.io/.",
+    "authors": [
+      "Rongfeng Zhao",
+      "Xuanhao Zhang",
+      "Zhaochen Guo",
+      "Xiang Shao",
+      "Zhongpan Zhu",
+      "Bin He",
+      "Jie Chen"
+    ],
+    "published": "2026-04-06T13:16:24+00:00",
+    "updated": "2026-04-06T13:16:24+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.MA"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2604.04664v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.02318v1",
+    "title": "Stop Wandering: Efficient Vision-Language Navigation via Metacognitive Reasoning",
+    "abstract": "Training-free Vision-Language Navigation (VLN) agents powered by foundation models can follow instructions and explore 3D environments. However, existing approaches rely on greedy frontier selection and passive spatial memory, leading to inefficient behaviors such as local oscillation and redundant revisiting. We argue that this stems from a lack of metacognitive capabilities: the agent cannot monitor its exploration progress, diagnose strategy failures, or adapt accordingly. To address this, we propose MetaNav, a metacognitive navigation agent integrating spatial memory, history-aware planning, and reflective correction. Spatial memory builds a persistent 3D semantic map. History-aware planning penalizes revisiting to improve efficiency. Reflective correction detects stagnation and uses an LLM to generate corrective rules that guide future frontier selection. Experiments on GOAT-Bench, HM3D-OVON, and A-EQA show that MetaNav achieves state-of-the-art performance while reducing VLM queries by 20.7%, demonstrating that metacognitive reasoning significantly improves robustness and efficiency.",
+    "authors": [
+      "Xueying Li",
+      "Feng Lyu",
+      "Hao Wu",
+      "Mingliu Liu",
+      "Jia-Nan Liu",
+      "Guozi Liu"
+    ],
+    "published": "2026-04-02T17:58:08+00:00",
+    "updated": "2026-04-02T17:58:08+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2604.02318v1",
+    "comment": "10 pages, 6 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.27577v1",
+    "title": "Structured Observation Language for Efficient and Generalizable Vision-Language Navigation",
+    "abstract": "Vision-Language Navigation (VLN) requires an embodied agent to navigate complex environments by following natural language instructions, which typically demands tight fusion of visual and language modalities. Existing VLN methods often convert raw images into visual tokens or implicit features, requiring large-scale visual pre-training and suffering from poor generalization under environmental variations (e.g., lighting, texture). To address these issues, we propose SOL-Nav (Structured Observation Language for Navigation), a novel framework that translates egocentric visual observations into compact structured language descriptions for efficient and generalizable navigation. Specifically, we divide RGB-D images into a N*N grid, extract representative semantic, color, and depth information for each grid cell to form structured text, and concatenate this with the language instruction as pure language input to a pre-trained language model (PLM). Experimental results on standard VLN benchmarks (R2R, RxR) and real-world deployments demonstrate that SOL-Nav significantly reduces the model size and training data dependency, fully leverages the reasoning and representation capabilities of PLMs, and achieves strong generalization to unseen environments.",
+    "authors": [
+      "Daojie Peng",
+      "Fulong Ma",
+      "Jun Ma"
+    ],
+    "published": "2026-03-29T08:34:05+00:00",
+    "updated": "2026-03-29T08:34:05+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2603.27577v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.20804v1",
+    "title": "Does Peer Observation Help? Vision-Sharing Collaboration for Vision-Language Navigation",
+    "abstract": "Vision-Language Navigation (VLN) systems are fundamentally constrained by partial observability, as an agent can only accumulate knowledge from locations it has personally visited. As multiple robots increasingly coexist in shared environments, a natural question arises: can agents navigating the same space benefit from each other's observations? In this work, we introduce Co-VLN, a minimalist, model-agnostic framework for systematically investigating whether and how peer observations from concurrently navigating agents can benefit VLN. When independently navigating agents identify common traversed locations, they exchange structured perceptual memory, effectively expanding each agent's receptive field at no additional exploration cost. We validate our framework on the R2R benchmark under two representative paradigms (the learning-based DUET and the zero-shot MapGPT), and conduct extensive analytical experiments to systematically reveal the underlying dynamics of peer observation sharing in VLN. Results demonstrate that vision-sharing enabled model yields substantial performance improvements across both paradigms, establishing a strong foundation for future research in collaborative embodied navigation.",
+    "authors": [
+      "Qunchao Jin",
+      "Yiliao Song",
+      "Qi Wu"
+    ],
+    "published": "2026-03-21T12:59:31+00:00",
+    "updated": "2026-03-21T12:59:31+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2603.20804v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.19822v1",
+    "title": "HUGE-Bench: A Benchmark for High-Level UAV Vision-Language-Action Tasks",
+    "abstract": "Existing UAV vision-language navigation (VLN) benchmarks have enabled language-guided flight, but they largely focus on long, step-wise route descriptions with goal-centric evaluation, making them less diagnostic for real operations where brief, high-level commands must be grounded into safe multi-stage behaviors. We present HUGE-Bench, a benchmark for High-Level UAV Vision-Language-Action (HL-VLA) tasks that tests whether an agent can interpret concise language and execute complex, process-oriented trajectories with safety awareness. HUGE-Bench comprises 4 real-world digital twin scenes, 8 high-level tasks, and 2.56M meters of trajectories, and is built on an aligned 3D Gaussian Splatting (3DGS)-Mesh representation that combines photorealistic rendering with collision-capable geometry for scalable generation and collision-aware evaluation. We introduce process-oriented and collision-aware metrics to assess process fidelity, terminal accuracy, and safety. Experiments on representative state-of-the-art VLA models reveal significant gaps in high-level semantic completion and safe execution, highlighting HUGE-Bench as a diagnostic testbed for high-level UAV autonomy.",
+    "authors": [
+      "Jingyu Guo",
+      "Ziye Chen",
+      "Ziwen Li",
+      "Zhengqing Gao",
+      "Jiaxin Huang",
+      "Hanlue Zhang",
+      "Fengming Huang",
+      "Yu Yao",
+      "Tongliang Liu",
+      "Mingming Gong"
+    ],
+    "published": "2026-03-20T10:08:42+00:00",
+    "updated": "2026-03-20T10:08:42+00:00",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2603.19822v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.19229v1",
+    "title": "NavTrust: Benchmarking Trustworthiness for Embodied Navigation",
+    "abstract": "There are two major categories of embodied navigation: Vision-Language Navigation (VLN), where agents navigate by following natural language instructions; and Object-Goal Navigation (OGN), where agents navigate to a specified target object. However, existing work primarily evaluates model performance under nominal conditions, overlooking the potential corruptions that arise in real-world settings. To address this gap, we present NavTrust, a unified benchmark that systematically corrupts input modalities, including RGB, depth, and instructions, in realistic scenarios and evaluates their impact on navigation performance. To our best knowledge, NavTrust is the first benchmark that exposes embodied navigation agents to diverse RGB-Depth corruptions and instruction variations in a unified framework. Our extensive evaluation of seven state-of-the-art approaches reveals substantial performance degradation under realistic corruptions, which highlights critical robustness gaps and provides a roadmap toward more trustworthy embodied navigation systems. Furthermore, we systematically evaluate four distinct mitigation strategies to enhance robustness against RGB-Depth and instructions corruptions. Our base models include Uni-NaVid and ETPNav. We deployed them on a real mobile robot and observed improved robustness to corruptions. The project website is: https://navtrust.github.io.",
+    "authors": [
+      "Huaide Jiang",
+      "Yash Chaudhary",
+      "Yuping Wang",
+      "Zehao Wang",
+      "Raghav Sharma",
+      "Manan Mehta",
+      "Yang Zhou",
+      "Lichao Sun",
+      "Zhiwen Fan",
+      "Zhengzhong Tu",
+      "Jiachen Li"
+    ],
+    "published": "2026-03-19T17:59:51+00:00",
+    "updated": "2026-03-19T17:59:51+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG",
+      "eess.SY"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2603.19229v1",
+    "comment": "Project Website: https://navtrust.github.io",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.19166v1",
+    "title": "Meanings and Measurements: Multi-Agent Probabilistic Grounding for Vision-Language Navigation",
+    "abstract": "Robots collaborating with humans must convert natural language goals into actionable, physically grounded decisions. For example, executing a command such as \"go two meters to the right of the fridge\" requires grounding semantic references, spatial relations, and metric constraints within a 3D scene. While recent vision language models (VLMs) demonstrate strong semantic grounding capabilities, they are not explicitly designed to reason about metric constraints in physically defined spaces. In this work, we empirically demonstrate that state-of-the-art VLM-based grounding approaches struggle with complex metric-semantic language queries. To address this limitation, we propose MAPG (Multi-Agent Probabilistic Grounding), an agentic framework that decomposes language queries into structured subcomponents and queries a VLM to ground each component. MAPG then probabilistically composes these grounded outputs to produce metrically consistent, actionable decisions in 3D space. We evaluate MAPG on the HM-EQA benchmark and show consistent performance improvements over strong baselines. Furthermore, we introduce a new benchmark, MAPG-Bench, specifically designed to evaluate metric-semantic goal grounding, addressing a gap in existing language grounding evaluations. We also present a real-world robot demonstration showing that MAPG transfers beyond simulation when a structured scene representation is available.",
+    "authors": [
+      "Swagat Padhan",
+      "Lakshya Jain",
+      "Bhavya Minesh Shah",
+      "Omkar Patil",
+      "Thao Nguyen",
+      "Nakul Gopalan"
+    ],
+    "published": "2026-03-19T17:20:56+00:00",
+    "updated": "2026-03-19T17:20:56+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CL",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2603.19166v1",
+    "comment": "Equal contribution: Swagat Padhan and Lakshya Jain, 9 pages, 6 figures, paper website: https://lakshya-asu.github.io/Meanings-Measurements-Multi-Agent-Probabilistic-Grounding/",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.16947v2",
+    "title": "LightZeroNav: Zero-Shot Vision Language Navigation in Continuous Environments Based on Lightweight VLMs",
+    "abstract": "Although vision-language navigation (VLN) has progressed rapidly, zero-shot VLN in continuous environments (VLN-CE) remains highly challenging when using lightweight vision-language models (VLMs), whose limited reasoning capacity makes long-horizon navigation unreliable. In this paper, we propose LightZeroNav to tackle the three major bottlenecks when using lightweight VLMs in zero-shot VLN-CE,i.e.,information redundancy from multi-source inputs, inaccurate progress estimation caused by noisy textual memory, and task entanglement between action execution and stage transition. Using only RGB observations and a lightweight open-source Qwen3-VL-8B backbone, LightZeroNav achieves competitive performance with GPT-4o (~200B) without task-specific training, graph search, or waypoint predictors, demonstrating its effectiveness in zero-shot VLN-CE.",
+    "authors": [
+      "Kun Luo",
+      "Xiangyu Dong",
+      "Xiaoguang Ma",
+      "Haoran Zhao",
+      "Yaoming Zhou"
+    ],
+    "published": "2026-03-16T14:07:51+00:00",
+    "updated": "2026-05-16T14:04:23+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2603.16947v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.15046v1",
+    "title": "AnoleVLA: Lightweight Vision-Language-Action Model with Deep State Space Models for Mobile Manipulation",
+    "abstract": "In this study, we address the problem of language-guided robotic manipulation, where a robot is required to manipulate a wide range of objects based on visual observations and natural language instructions. This task is essential for service robots that operate in human environments, and requires safety, efficiency, and task-level generality. Although Vision-Language-Action models (VLAs) have demonstrated strong performance for this task, their deployment in resource-constrained environments remains challenging because of the computational cost of standard transformer backbones. To overcome this limitation, we propose AnoleVLA, a lightweight VLA that uses a deep state space model to process multimodal sequences efficiently. The model leverages its lightweight and fast sequential state modeling to process visual and textual inputs, which allows the robot to generate trajectories efficiently. We evaluated the proposed method in both simulation and physical experiments. Notably, in real-world evaluations, AnoleVLA outperformed a representative large-scale VLA by 21 points for the task success rate while achieving an inference speed approximately three times faster.",
+    "authors": [
+      "Yusuke Takagi",
+      "Motonari Kambara",
+      "Daichi Yashima",
+      "Koki Seno",
+      "Kento Tokura",
+      "Komei Sugiura"
+    ],
+    "published": "2026-03-16T09:57:45+00:00",
+    "updated": "2026-03-16T09:57:45+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2603.15046v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.26690v1",
+    "title": "SpatialPoint: Spatial-aware Point Prediction for Embodied Localization",
+    "abstract": "Embodied intelligence fundamentally requires a capability to determine where to act in 3D space. We formalize this requirement as embodied localization -- the problem of predicting executable 3D points conditioned on visual observations and language instructions. We instantiate embodied localization with two complementary target types: touchable points, surface-grounded 3D points enabling direct physical interaction, and air points, free-space 3D points specifying placement and navigation goals, directional constraints, or geometric relations. Embodied localization is inherently a problem of embodied 3D spatial reasoning -- yet most existing vision-language systems rely predominantly on RGB inputs, necessitating implicit geometric reconstruction that limits cross-scene generalization, despite the widespread adoption of RGB-D sensors in robotics. To address this gap, we propose SpatialPoint, a spatial-aware vision-language framework with careful design that integrates structured depth into a vision-language model (VLM) and generates camera-frame 3D coordinates. We construct a 2.6M-sample RGB-D dataset covering both touchable and air points QA pairs for training and evaluation. Extensive experiments demonstrate that incorporating depth into VLMs significantly improves embodied localization performance. We further validate SpatialPoint through real-robot deployment across three representative tasks: language-guided robotic arm grasping at specified locations, object placement to target destinations, and mobile robot navigation to goal positions.",
+    "authors": [
+      "Qiming Zhu",
+      "Zhirui Fang",
+      "Tianming Zhang",
+      "Chuanxiu Liu",
+      "Xiaoke Jiang",
+      "Lei Zhang"
+    ],
+    "published": "2026-03-16T07:03:48+00:00",
+    "updated": "2026-03-16T07:03:48+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2603.26690v1",
+    "comment": "19 pages, 12 figures, supplementary material included",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.14807v1",
+    "title": "HiMemVLN: Enhancing Reliability of Open-Source Zero-Shot Vision-and-Language Navigation with Hierarchical Memory System",
+    "abstract": "LLM-based agents have demonstrated impressive zero-shot performance in vision-language navigation (VLN) tasks. However, most zero-shot methods primarily rely on closed-source LLMs as navigators, which face challenges related to high token costs and potential data leakage risks. Recent efforts have attempted to address this by using open-source LLMs combined with a spatiotemporal CoT framework, but they still fall far short compared to closed-source models. In this work, we identify a critical issue, Navigation Amnesia, through a detailed analysis of the navigation process. This issue leads to navigation failures and amplifies the gap between open-source and closed-source methods. To address this, we propose HiMemVLN, which incorporates a Hierarchical Memory System into a multimodal large model to enhance visual perception recall and long-term localization, mitigating the amnesia issue and improving the agent's navigation performance. Extensive experiments in both simulated and real-world environments demonstrate that HiMemVLN achieves nearly twice the performance of the open-source state-of-the-art method. The code is available at https://github.com/lvkailin0118/HiMemVLN.",
+    "authors": [
+      "Kailin Lyu",
+      "Kangyi Wu",
+      "Pengna Li",
+      "Xiuyu Hu",
+      "Qingyi Si",
+      "Cui Miao",
+      "Ning Yang",
+      "Zihang Wang",
+      "Long Xiao",
+      "Lianyu Hu",
+      "Jingyuan Sun",
+      "Ce Hao"
+    ],
+    "published": "2026-03-16T04:23:29+00:00",
+    "updated": "2026-03-16T04:23:29+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2603.14807v1",
+    "comment": "9 pages, 7 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.14363v1",
+    "title": "AerialVLA: A Vision-Language-Action Model for UAV Navigation via Minimalist End-to-End Control",
+    "abstract": "Vision-Language Navigation (VLN) for Unmanned Aerial Vehicles (UAVs) demands complex visual interpretation and continuous control in dynamic 3D environments. Existing hierarchical approaches rely on dense oracle guidance or auxiliary object detectors, creating semantic gaps and limiting genuine autonomy. We propose AerialVLA, a minimalist end-to-end Vision-Language-Action framework mapping raw visual observations and fuzzy linguistic instructions directly to continuous physical control signals. First, we introduce a streamlined dual-view perception strategy that reduces visual redundancy while preserving essential cues for forward navigation and precise grounding, which additionally facilitates future simulation-to-reality transfer. To reclaim genuine autonomy, we deploy a fuzzy directional prompting mechanism derived solely from onboard sensors, completely eliminating the dependency on dense oracle guidance. Ultimately, we formulate a unified control space that integrates continuous 3-Degree-of-Freedom (3-DoF) kinematic commands with an intrinsic landing signal, freeing the agent from external object detectors for precision landing. Extensive experiments on the TravelUAV benchmark demonstrate that AerialVLA achieves state-of-the-art performance in seen environments. Furthermore, it exhibits superior generalization in unseen scenarios by achieving nearly three times the success rate of leading baselines, validating that a minimalist, autonomy-centric paradigm captures more robust visual-motor representations than complex modular systems.",
+    "authors": [
+      "Peng Xu",
+      "Zhengnan Deng",
+      "Jiayan Deng",
+      "Zonghua Gu",
+      "Shaohua Wan"
+    ],
+    "published": "2026-03-15T13:02:13+00:00",
+    "updated": "2026-03-15T13:02:13+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2603.14363v1",
+    "comment": "18 pages, 4 figures. Code and demo videos will be available at: https://github.com/XuPeng23/AerialVLA",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.12696v2",
+    "title": "HaltNav: Reactive Visual Halting over Lightweight Topological Priors for Robust Vision-Language Navigation",
+    "abstract": "Vision-and-Language Navigation (VLN) is shifting from rigid, step-by-step instruction following toward open-vocabulary, goal-oriented autonomy. Achieving this transition without exhaustive routing prompts requires agents to leverage structural priors. While prior work often assumes computationally heavy 2D/3D metric maps, we instead exploit a lightweight, text-based osmAG (OpenStreetMap Area Graph), a floorplan-level topological representation that is easy to obtain and maintain. However, global planning over a prior map alone is brittle in real-world deployments, where local connectivity can change (e.g., closed doors or crowded passages), leading to execution-time failures. To address this gap, we propose a hierarchical navigation framework HaltNav that couples the robust global planning of osmAG with the local exploration and instruction-grounding capability of VLN. Our approach features an MLLM-based brain module, which is capable of high-level task grounding and obstruction awareness. Conditioned on osmAG, the brain converts the global route into a sequence of localized execution snippets, providing the VLN executor with prior-grounded, goal-centric sub-instructions. Meanwhile, it detects local anomalies via a mechanism we term Reactive Visual Halting (RVH), which interrupts the local control loop, updates osmAG by invalidating the corresponding topology, and triggers replanning to orchestrate a viable detour. To train this halting capability efficiently, we introduce a data synthesis pipeline that leverages generative models to inject realistic obstacles into otherwise navigable scenes, substantially enriching hard negative samples. Extensive experiments demonstrate that our hierarchical framework outperforms several baseline methods without tedious language instructions, and significantly improves robustness for long-horizon vision-language navigation under environmental changes.",
+    "authors": [
+      "Zihui Yu",
+      "Pingcong Li",
+      "Bichi Zhang",
+      "Sören Schwertfeger"
+    ],
+    "published": "2026-03-13T06:22:35+00:00",
+    "updated": "2026-03-19T01:12:15+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2603.12696v2",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.09740v1",
+    "title": "Let's Reward Step-by-Step: Step-Aware Contrastive Alignment for Vision-Language Navigation in Continuous Environments",
+    "abstract": "Vision-Language Navigation in Continuous Environments (VLN-CE) requires agents to learn complex reasoning from long-horizon human interactions. While Multi-modal Large Language Models (MLLMs) have driven recent progress, current training paradigms struggle to balance generalization capability, error recovery and training stability. Specifically, (i) policies derived from SFT suffer from compounding errors, struggling to recover from out-of-distribution states, and (ii) Reinforcement Fine-Tuning (RFT) methods e.g. GRPO are bottlenecked by sparse outcome rewards. Their binary feedback fails to assign credit to individual steps, leading to gradient signal collapse in failure dominant batches. To address these challenges, we introduce Step-Aware Contrastive Alignment (SACA), a framework designed to extract dense supervision from imperfect trajectories. At its core, the Perception-Grounded Step-Aware auditor evaluates progress step-by-step, disentangling failed trajectories into valid prefixes and exact divergence points. Leveraging these signals, Scenario-Conditioned Group Construction mechanism dynamically routes batches to specialized resampling and optimization strategies. Extensive experiments on VLN-CE benchmarks demonstrate that SACA achieves state-of-the-art performance.",
+    "authors": [
+      "Haoyuan Li",
+      "Rui Liu",
+      "Hehe Fan",
+      "Yi Yang"
+    ],
+    "published": "2026-03-10T14:45:50+00:00",
+    "updated": "2026-03-10T14:45:50+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2603.09740v1",
+    "comment": "28 pages, 10 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  }
+]

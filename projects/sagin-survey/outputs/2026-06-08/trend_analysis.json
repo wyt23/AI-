@@ -1,0 +1,53 @@
+{
+  "category_trend": {
+    "2026": {
+      "UAV通信与感知": 1,
+      "Wireless Communications and 6G Networks": 1,
+      "Wireless Backhaul for SAGIN": 1,
+      "3D Fluid Antenna System for SAGIN": 1,
+      "Intent-Based Networking": 1,
+      "异构RAN管理与编排": 1,
+      "卫星通信": 1,
+      "Cell-Free Massive MIMO": 1,
+      "LEO Satellite Communication": 1,
+      "Satellite Communication Resource Allocation": 1
+    }
+  },
+  "innovation_distribution": {
+    "系统设计创新": 8,
+    "应用场景拓展创新": 3,
+    "效率与可扩展性创新": 2,
+    "通信感知一体化创新": 1,
+    "综述分类与展望": 1,
+    "Architecture innovation": 1,
+    "System design innovation": 1,
+    "Application scenario expansion innovation": 1,
+    "评测方法创新": 1,
+    "方法创新": 1
+  },
+  "summary": {
+    "total_papers": 10,
+    "years": [
+      "2026"
+    ],
+    "yearly_total": {
+      "2026": 10
+    },
+    "dominant_categories": {
+      "2026": [
+        {
+          "category": "UAV通信与感知",
+          "count": 1
+        },
+        {
+          "category": "Wireless Communications and 6G Networks",
+          "count": 1
+        },
+        {
+          "category": "Wireless Backhaul for SAGIN",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

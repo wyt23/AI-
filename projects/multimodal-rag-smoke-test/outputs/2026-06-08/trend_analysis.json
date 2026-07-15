@@ -1,0 +1,37 @@
+{
+  "category_trend": {
+    "2026": {
+      "Multi-modal RAG": 5,
+      "Legal & Financial": 1
+    }
+  },
+  "innovation_distribution": {
+    "多模态RAG创新": 6,
+    "测评与基准创新": 3,
+    "检索模块创新": 2,
+    "索引与知识库组织创新": 1,
+    "鲁棒性与可靠性创新": 1,
+    "训练/微调范式创新": 1
+  },
+  "summary": {
+    "total_papers": 6,
+    "years": [
+      "2026"
+    ],
+    "yearly_total": {
+      "2026": 6
+    },
+    "dominant_categories": {
+      "2026": [
+        {
+          "category": "Multi-modal RAG",
+          "count": 5
+        },
+        {
+          "category": "Legal & Financial",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

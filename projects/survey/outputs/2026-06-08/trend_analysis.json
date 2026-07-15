@@ -1,0 +1,41 @@
+{
+  "category_trend": {
+    "2026": {
+      "Other": 11,
+      "Multi-modal RAG": 23
+    }
+  },
+  "innovation_distribution": {
+    "架构创新": 24,
+    "多模态RAG创新": 9,
+    "应用领域拓展创新": 8,
+    "训练/微调范式创新": 7,
+    "效率与可扩展性创新": 7,
+    "测评与基准创新": 6,
+    "推理/解码策略创新": 5,
+    "鲁棒性与可靠性创新": 3,
+    "交互与Agent协同创新": 3,
+    "数据集与基准创新": 1
+  },
+  "summary": {
+    "total_papers": 34,
+    "years": [
+      "2026"
+    ],
+    "yearly_total": {
+      "2026": 34
+    },
+    "dominant_categories": {
+      "2026": [
+        {
+          "category": "Multi-modal RAG",
+          "count": 23
+        },
+        {
+          "category": "Other",
+          "count": 11
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+2026-06-06 13:13:53,515 | INFO     | fetch_arxiv.py:908 | ============================================================
+2026-06-06 13:13:53,515 | INFO     | fetch_arxiv.py:909 | 文献抓取模块 v2 启动
+2026-06-06 13:13:53,516 | INFO     | fetch_arxiv.py:910 | 选题: Retrieval-Augmented Generation for Large Language Models
+2026-06-06 13:13:53,516 | INFO     | fetch_arxiv.py:911 | ============================================================
+2026-06-06 13:13:53,516 | INFO     | fetch_arxiv.py:680 | 搜索查询: ((abs:"retrieval augmented generation" OR ti:"retrieval augmented generation") OR (abs:"retrieval augmented language model" OR ti:"retrieval augmented language model") OR (abs:"dense passage retrieval" OR ti:"dense passage retrieval") OR (abs:"knowledge retrieval generation" OR ti:"knowledge retrieval generation") OR (abs:"RAG for knowledge intensive" OR ti:"RAG for knowledge intensive") OR (abs:"retrieval augmented large language model" OR ti:"retrieval augmented large language model") OR (abs:"retrieval enhanced generation" OR ti:"retrieval enhanced generation") OR (abs:"graph retrieval augmented generation" OR ti:"graph retrieval augmented generation") OR (abs:"agentic retrieval augmented generation" OR ti:"agentic retrieval augmented generation")) AND (cat:cs.CL OR cat:cs.IR OR cat:cs.AI OR cat:cs.LG)
+2026-06-06 13:13:53,516 | INFO     | fetch_arxiv.py:684 | 时间范围: 最近 2 年（全量）
+2026-06-06 13:13:53,516 | INFO     | fetch_arxiv.py:726 | 第 1 轮：按相关性排序（覆盖更广时间范围），请求 80 篇
+2026-06-06 13:13:56,276 | INFO     | fetch_arxiv.py:765 |   返回 80 篇，过滤后保留 66 篇（累计新增 66 篇）
+2026-06-06 13:13:57,517 | INFO     | fetch_arxiv.py:726 | 第 2 轮：按最新提交日期排序（补全最新论文），请求 80 篇
+2026-06-06 13:14:01,763 | INFO     | fetch_arxiv.py:765 |   返回 80 篇，过滤后保留 80 篇（累计新增 146 篇）
+2026-06-06 13:14:01,764 | INFO     | fetch_arxiv.py:775 | 新抓取论文内部去重: 146 → 141 篇
+2026-06-06 13:14:01,764 | INFO     | fetch_arxiv.py:794 | 全量模式：共 141 篇论文
+2026-06-06 13:14:01,789 | INFO     | utils.py:145 | 已保存 data/papers_raw.json (141 条记录)
+2026-06-06 13:14:01,789 | INFO     | fetch_arxiv.py:954 | ============================================================
+2026-06-06 13:14:01,789 | INFO     | fetch_arxiv.py:955 | 抓取完成！模式: 真实 API
+2026-06-06 13:14:01,789 | INFO     | fetch_arxiv.py:956 | 总论文数: 141
+2026-06-06 13:14:01,789 | INFO     | fetch_arxiv.py:960 | 含 Introduction 数据: 0 篇
+2026-06-06 13:14:01,789 | INFO     | fetch_arxiv.py:962 | 含 Conclusion 数据: 0 篇
+2026-06-06 13:14:01,789 | INFO     | fetch_arxiv.py:971 | Top-5 分类分布: cs.CL(88), cs.AI(75), cs.IR(59), cs.LG(21), cs.CR(10)
+2026-06-06 13:14:01,789 | INFO     | fetch_arxiv.py:982 | 论文时间跨度: 2024-06 ~ 2026-06
+2026-06-06 13:14:01,789 | INFO     | fetch_arxiv.py:984 | 每月平均论文数: 7.0 篇

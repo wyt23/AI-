@@ -1,0 +1,164 @@
+{
+  "category_trend": {
+    "2025": {
+      "Robotic Manipulation": 27,
+      "Vision-Language Navigation": 3,
+      "Robotic Manipulation Benchmarking": 1,
+      "Embodied Vision-Language Navigation": 1,
+      "Vision-Language-Action Models": 1,
+      "Robotic Manipulation with Reasoning": 1,
+      "Robotic Manipulation Simulation": 1,
+      "Robotic Manipulation Video Generation": 1,
+      "Vision-Language-Action Model": 1
+    },
+    "2026": {
+      "Vision-Language-Action Model for Robotic Manipulation": 1,
+      "Robotic Manipulation": 76,
+      "Vision-Language Navigation": 12,
+      "Dexterous Robot Manipulation": 1,
+      "Robotic Ultrasound": 1,
+      "Robot Learning": 3,
+      "Robotic Manipulation Safety": 1,
+      "Robot Control": 2,
+      "Robotic System Evaluation": 1,
+      "World Models for Robot Navigation": 1,
+      "Robotic Manipulation Benchmarking": 1,
+      "机器人操作基准评估": 1,
+      "Embodied Scene Reconstruction": 1,
+      "Safety Alignment": 1,
+      "Simulation Platform for Robotics": 1,
+      "Robotic Manipulation and Navigation": 1,
+      "Robotic Manipulation Failure Detection": 1,
+      "Vision-Language-Action Model": 2,
+      "Embodied AI Robustness Evaluation": 1,
+      "具身场景生成": 1,
+      "Benchmarking for Robotic Manipulation": 1,
+      "Robot Learning and Policy Optimization": 1,
+      "Adaptive Navigation": 1,
+      "Robotic Manipulation with VLA": 1,
+      "Safety Alignment for VLA": 1,
+      "World Models for Robotic Policy Evaluation": 1,
+      "Autonomous Driving, End-to-End Planning, Vision-Language-Action Model": 1,
+      "Autonomous Driving": 1,
+      "Interactive Robot Manipulation with Human Gaze": 1,
+      "具身基础模型（Embodied Foundation Model）": 1,
+      "Robotic Manipulation (Dexterous Manipulation)": 1,
+      "Vision-Language-Action Model Diagnostics": 1,
+      "World Models Benchmarking": 2,
+      "Autonomous Driving Safety": 1,
+      "World Models": 1,
+      "Robotic Manipulation Security": 1,
+      "Robotic Manipulation with Tactile Feedback": 1,
+      "Benchmarking for VLA Models": 1,
+      "World Models for Robotic Manipulation": 1,
+      "VR-enhanced Robotic Manipulation": 1,
+      "Robotic Manipulation via Imitation Learning": 1,
+      "Vision-Language-Action Model Robustness": 1,
+      "Cross-Embodied Policy Learning": 1,
+      "Robotic Manipulation from Human Demonstrations": 1,
+      "Simulation Infrastructure": 1,
+      "Vision-Language-Action Model for Robot Navigation": 1,
+      "Robotic Manipulation with Gesture": 1
+    }
+  },
+  "innovation_distribution": {
+    "架构创新": 57,
+    "训练/微调范式创新": 50,
+    "多模态建模创新": 42,
+    "推理/规划策略创新": 41,
+    "系统设计创新": 39,
+    "效率与可扩展性创新": 33,
+    "评测方法创新": 24,
+    "数据集与基准创新": 19,
+    "安全与鲁棒性创新": 18,
+    "应用场景拓展创新": 16,
+    "交互与智能体协同创新": 5,
+    "方法创新": 3,
+    "算法创新": 2,
+    "训练范式创新": 2,
+    "数据增强创新": 1,
+    "数据增强方法创新": 1,
+    "Architecture innovation": 1,
+    "Dataset and benchmark innovation": 1,
+    "效率优化": 1,
+    "神经形态计算": 1,
+    "数据生成方法创新": 1,
+    "物理约束建模创新": 1,
+    "表征对齐创新": 1,
+    "规划策略创新": 1,
+    "多任务统一建模": 1,
+    "基准创新": 1,
+    "世界模型应用创新": 1,
+    "交互式模拟框架": 1,
+    "基准数据集创新": 1,
+    "控制理论创新": 1,
+    "轨迹优化策略创新": 1,
+    "攻击方法创新": 1,
+    "应用场景拓展": 1,
+    "理论创新": 1,
+    "控制策略创新": 1,
+    "数据效率创新": 1,
+    "零样本迁移创新": 1,
+    "可解释性创新": 1,
+    "系统分类综述": 1,
+    "架构范式总结": 1,
+    "系统综述": 1,
+    "分类框架": 1,
+    "数据集与基准评估": 1,
+    "基准测试创新": 1,
+    "分类法创新": 1,
+    "零样本自适应": 1,
+    "新视角合成": 1,
+    "即插即用": 1,
+    "数据缩放原则分析": 1,
+    "分布去偏方法": 1,
+    "多模态感知集成": 1,
+    "传感器掩码图像统一表示": 1,
+    "VLA模型扩展": 1,
+    "硬件设计创新": 1,
+    "系统集成创新": 1,
+    "架构无关的空间等变性方法": 1,
+    "群等变规范化框架": 1
+  },
+  "summary": {
+    "total_papers": 175,
+    "years": [
+      "2025",
+      "2026"
+    ],
+    "yearly_total": {
+      "2025": 37,
+      "2026": 138
+    },
+    "dominant_categories": {
+      "2025": [
+        {
+          "category": "Robotic Manipulation",
+          "count": 27
+        },
+        {
+          "category": "Vision-Language Navigation",
+          "count": 3
+        },
+        {
+          "category": "Robotic Manipulation Benchmarking",
+          "count": 1
+        }
+      ],
+      "2026": [
+        {
+          "category": "Robotic Manipulation",
+          "count": 76
+        },
+        {
+          "category": "Vision-Language Navigation",
+          "count": 12
+        },
+        {
+          "category": "Robot Learning",
+          "count": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "category_trend": {
+    "2026": {
+      "Photonic Device Design": 1,
+      "分布式光纤传感": 1,
+      "机器学习模型线性化": 1,
+      "神经网络架构复杂度分析": 1,
+      "光纤传感应用": 1
+    }
+  },
+  "innovation_distribution": {
+    "架构创新": 3,
+    "应用场景拓展创新": 3,
+    "训练/微调范式创新": 2,
+    "系统设计创新": 1,
+    "效率与可扩展性创新": 1,
+    "评测方法创新": 1
+  },
+  "summary": {
+    "total_papers": 5,
+    "years": [
+      "2026"
+    ],
+    "yearly_total": {
+      "2026": 5
+    },
+    "dominant_categories": {
+      "2026": [
+        {
+          "category": "Photonic Device Design",
+          "count": 1
+        },
+        {
+          "category": "分布式光纤传感",
+          "count": 1
+        },
+        {
+          "category": "机器学习模型线性化",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

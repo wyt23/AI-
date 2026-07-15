@@ -1,0 +1,262 @@
+[
+  {
+    "arxiv_id": "2607.02440v1",
+    "title": "EvoPolicyGym: Evaluating Autonomous Policy Evolution in Interactive Environments",
+    "abstract": "Autonomous agents are increasingly expected to improve executable policies through feedback, yet existing evaluations often collapse this process into a final score or confound it with open-ended software-engineering progress. We introduce Autonomous Policy Evolution, a controlled evaluation setting in which a harness-model agent repeatedly edits an executable policy system under a fixed interaction budget. We instantiate this setting in EvoPolicyGym, a benchmark built from compact interactive RL environments that evaluates how agents iteratively improve explored policies. On the EvoPolicyGym suite, GPT-5.5 achieves the strongest aggregate rank score and top-two performance on all 16 environments. Beyond leaderboard results, EvoPolicyGym also provides trajectory-level diagnostics that distinguish how agents allocate budget, convert feedback into parametric tuning. These analyses show that strong autonomous policy evolution depends not only on isolated task wins, but on discovering task-appropriate mechanisms and refining policies under bounded feedback.",
+    "authors": [
+      "Zhilin Wang",
+      "Han Song",
+      "Runzhe Zhan",
+      "Jusen Du",
+      "Jiacheng Chen",
+      "Tianle Li",
+      "Qingyu Yin",
+      "Yulun Wu",
+      "Zhennan Shen",
+      "Tong Zhu",
+      "Yanshu Li",
+      "Guanjie Chen",
+      "Derek F. Wong",
+      "Yafu Li",
+      "Yu Cheng",
+      "Yang Yang"
+    ],
+    "published": "2026-07-02T17:10:13+00:00",
+    "updated": "2026-07-02T17:10:13+00:00",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2607.02440v1",
+    "comment": "24 pages",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.02426v1",
+    "title": "QFedAgent: Quantum-Enhanced Personalized Federated Learning for Multi-Agent Activity Recognition",
+    "abstract": "Federated learning (FL) enables collaborative model training across distributed devices without sharing raw data, making it suitable for privacy-sensitive robotic sensing applications. However, multi-agent systems generate heterogeneous and non-independent and identically distributed (non-IID) multimodal sensor streams that degrade conventional FL algorithms, while classical fusion modules introduce substantial parameter overhead and communication cost. This paper proposes QFedAgent, a hybrid quantum-classical personalized FL framework for multi-agent activity recognition. The approach integrates a variational quantum circuit fusion module that models accelerometer--gyroscope interactions through quantum state encoding and entanglement, requiring only 72 quantum rotation parameters versus 33K in classical multi-layer perceptron-based fusion, achieving approximately 10x total parameter reduction. Experiments on the OPPORTUNITY dataset under subject-based non-IID partitions demonstrate 97.7% mean test accuracy, confirming that parameter-efficient quantum fusion remains competitive with conventional federated baselines.",
+    "authors": [
+      "Quoc Bao Phan",
+      "Tuy Tan Nguyen"
+    ],
+    "published": "2026-07-02T16:54:35+00:00",
+    "updated": "2026-07-02T16:54:35+00:00",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primary_category": "cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2607.02426v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.02057v1",
+    "title": "Prompt Coverage Adequacy",
+    "abstract": "In recent years, it has become increasingly evident that large language models (LLMs) and autonomous agents raise the level of abstraction in software development by shifting the focus from writing precise procedures to expressing intents and goals. This paradigm shift introduces new challenges, particularly in how testing should be guided when prompts, rather than code, become primary development artifacts. To address this challenge, we propose Prompt Coverage Adequacy, a novel coverage criterion designed to support the testing of code generated from task descriptions. Prompt Coverage Adequacy serves as an analog to traditional code coverage, but operates at the level of prompts used in LLM and agent-based programming. Specifically, it measures how well a given test suite satisfies the requirements expressed in a prompt by leveraging the attention mechanisms of LLMs. We evaluate a simple instantiation of this criterion, based on attention boosting, across two datasets and multiple LLMs. Our results demonstrate that Prompt Coverage is associated with fault-detection effectiveness and can uncover over 30+% more faults than traditional code coverage when used to guide test generation. These findings suggest that Prompt Coverage Adequacy can serve as a foundation for developing testing metrics better suited to the emerging paradigm of LLM-driven software development, addressing the limitations of classical coverage criteria in this new context.",
+    "authors": [
+      "Florian Tambon",
+      "Michael Konstantinou",
+      "Cedric Richter",
+      "Charles Chenouard",
+      "Mark Harman",
+      "Mike Papadakis"
+    ],
+    "published": "2026-07-02T11:35:39+00:00",
+    "updated": "2026-07-02T11:35:39+00:00",
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "primary_category": "cs.SE",
+    "pdf_url": "https://arxiv.org/pdf/2607.02057v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.01988v1",
+    "title": "Episodic-to-Semantic Consolidation Without Identity Drift",
+    "abstract": "Long-running adaptive intelligent agents face a structural tension between knowledge consolidation and information integrity. Memory consolidation is conventionally treated as an agent-changing operation: a model is fine-tuned, a prompt rewritten, a policy distilled, or a reflection appended to the context that governs future behaviour. In regulated autonomic deployment this is a liability because the agent operates under commitments and audit contracts that bind to a specific, cryptographically certified identity. We propose to treat consolidation not as a mutation of the planner or the identity manifest, but as a deterministic function f: M^ep -> M^sem over episodic memory whose output is a separately addressable semantic knowledge layer; the identity hash does not read M^sem, so consolidation updates knowledge without changing the agent's certified identity. We give a formal account of the agent representation, prove identity invariance through a structural lemma on the manifest's hash-input set, specify a deterministic aggregation algorithm whose outputs are auditable database rows with explicit confidence and supporting-event provenance, and validate the construction with synthetic experiments demonstrating per-field correctness, byte-equal identity across consolidation passes, and a mean 79.82% reduction in unproductive planner attempts (95% BCa CI [78.02%, 81.49%] across 10 seeds) against a calibrated Bayesian-shrunk baseline. The construction is a knowledge-update discipline for autonomic agents in which lessons accumulate as queryable facts while the agent's certified identity remains byte-equal across its operational lifetime, with an embodied service agent as the running case study.",
+    "authors": [
+      "Xue Qin",
+      "Simin Luan",
+      "Cong Yang",
+      "Zhijun Li"
+    ],
+    "published": "2026-07-02T10:18:45+00:00",
+    "updated": "2026-07-02T10:18:45+00:00",
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "primary_category": "cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2607.01988v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.01766v1",
+    "title": "SimWorlds: A Multi-Agent System for Dynamic 3D Scene Creation",
+    "abstract": "LLM agents are increasingly used to translate natural language into 3D scenes in a procedural way, but existing systems focus on static output. Dynamic 4D scenes from text alone, in which liquids flow, particles emit, rigid bodies cascade, and articulated mechanisms move, remain largely unexplored despite their value as editable content and as physics-grounded training data for video generation and embodied AI. Two challenges set the dynamic case apart from static text-to-scene work: an agent must jointly coordinate spatial layout, multiple physics solvers, temporal sequencing, camera, and lighting in a single coherent scene, and verifying motion correctness from rendered video is fundamentally harder than judging a single image. We present SimWorlds: a multi-agent framework that produces dynamic, editable 4D scenes from text, with Blender-specific procedural knowledge, a planner-coder-reviewer workflow driving a fixed ordered sequence of construction stages, a layered scene protocol enforced by a deterministic verifier, and a runtime-state inspection tool suite that catches mechanism failures the rendered image cannot reveal. We also introduce 4DBuildBench, a benchmark for assessing both visual fidelity and physical consistency of the procedural dynamic 3D scenes generated from text prompts. Experiments show that SimWorlds outperforms prior dynamic Blender generation baselines.",
+    "authors": [
+      "Chunjiang Liu",
+      "Xiaoyuan Wang",
+      "Haoyu Chen",
+      "Yizhou Zhao",
+      "Ming-Hsuan Yang",
+      "László A. Jeni"
+    ],
+    "published": "2026-07-02T06:29:18+00:00",
+    "updated": "2026-07-02T06:29:18+00:00",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2607.01766v1",
+    "comment": "20 pages, 3 figures. Project page: https://dynsimworlds.github.io",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.01741v1",
+    "title": "Full Bayesian Reinforcement Learning via LF-IBIS",
+    "abstract": "Reinforcement Learning (RL) is a sequential decision-making framework in which an agent learns optimal policies through interaction with an environment by maximizing cumulative rewards. Among RL methods, Bayesian Reinforcement Learning (BRL) addresses common practical challenges related to data scarcity by leveraging prior knowledge about the environment and sequential belief updates. However, most BRL approaches require an explicit likelihood function, which is frequently inaccessible or intractable in real-world settings.   We propose Likelihood-Free Iterated Batch Importance Sampling (LF-IBIS), a novel algorithm for BRL that updates the agent's beliefs online as new interactions become available. By combining Approximate Bayesian Computation with Iterated Batch Importance Sampling, LF-IBIS enables full Bayesian inference in settings where the environment dynamics are not described by an explicit or tractable likelihood. The method yields approximate posterior distributions over both environment parameters and optimal policies, providing a quantification of policy uncertainty useful for a Bayesian treatment of the exploration-exploitation trade-off. We test the method on a simulation study in response-adaptive randomization in clinical trials, where closed-form posteriors enable validation. Additional experiments address settings where the posterior has no closed form and illustrate online policy updating based on the posterior distribution of the optimal policy.",
+    "authors": [
+      "Stefano Masini",
+      "Cecilia Viscardi",
+      "Michela Baccini"
+    ],
+    "published": "2026-07-02T05:54:01+00:00",
+    "updated": "2026-07-02T05:54:01+00:00",
+    "categories": [
+      "stat.ML",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "pdf_url": "https://arxiv.org/pdf/2607.01741v1",
+    "comment": "37 pages, 12 figures, 4 tables",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.01661v1",
+    "title": "Diverse Evidence, Better Forecasts: Multi-Agent Deliberation Under Information Asymmetry",
+    "abstract": "Multi-agent systems are increasingly used for forecasting future events, as deliberation among multiple LLMs is believed to improve reasoning and calibration. Yet existing approaches overlook a critical design choice: what information each agent receives. When all agents are given identical evidence, deliberation collapses into herding rather than genuine belief revision, leaving multi-agent systems little better than a single agent. We identify this as a fundamental gap and propose designed information asymmetry to close it: by partitioning evidence into shared public and disjoint private subsets, each agent holds exclusive knowledge that can only reach others through deliberation. We theoretically show that this decomposition reduces inter-agent error correlation, and instantiate it in InfoDelphi, a framework combining relevance-aware evidence routing, rationale-based iterative deliberation, and confidence-weighted aggregation. On PolyGym, a benchmark of 375 binary forecasting questions derived from real-world prediction markets, InfoDelphi outperforms the strongest single-agent and multi-agent baselines by 12--18% in Brier score and 4--8 percentage points in accuracy. More detailed experiments confirm that removing information asymmetry eliminates most deliberation gains, establishing diversity of input as the key enabler of effective multi-agent reasoning.",
+    "authors": [
+      "Yuante Li",
+      "Yicheng Tao",
+      "Kate Zhang",
+      "Taozhi Wang",
+      "Gefei Gu",
+      "Yaxin Zhou"
+    ],
+    "published": "2026-07-02T03:41:25+00:00",
+    "updated": "2026-07-02T03:41:25+00:00",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2607.01661v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.01600v1",
+    "title": "BOUNDARY_SYNC: Measuring Communication-Induced Representational Coupling in Multi-Agent LLM Systems",
+    "abstract": "As large language models (LLMs) are deployed as communicating agents, does inter-agent communication cause outputs to converge? We introduce BOUNDARY_SYNC, a protocol measuring representational coupling via the Coupling Amplification Factor (CAF = JSD_cond / JSD_baseline), where CAF < 1 indicates homogenization and CAF > 1 indicates diversification. In controlled GPT-4o experiments (N=30, ~9,900 API calls), we measure coupling in text and image communication. Key findings: (1) text communication causes significant homogenization (CAF=0.803 [0.740, 0.873], d=1.30, p<0.001), confirmed by no-communication ablation and prompt-perturbation controls; (2) image communication also homogenizes under within-modality baselines (CAF=0.834 [0.811, 0.858]), with comparable proportional effect; (3) group size moderates coupling direction -- K=5 produces homogenization while K=3 yields CAF > 1.0 (point estimates 1.14 and 1.06, CI pending), suggesting a directional shift toward diversification; (4) cross-model replication shows extreme variation (CAF 0.034-0.803), with DeepSeek dominated by format artifacts; (5) coupling is stateless -- driven by prompt context rather than cumulative updating, with continuous consensus producing monotonic convergence. These results establish LLM agent coupling as real, measurable, and controllable at the prompt level, with direct implications for multi-agent system design.",
+    "authors": [
+      "Zewen Liu"
+    ],
+    "published": "2026-07-02T01:55:57+00:00",
+    "updated": "2026-07-02T01:55:57+00:00",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "primary_category": "cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2607.01600v1",
+    "comment": "18 pages, 3 figures, 2 tables",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.01531v1",
+    "title": "OPINE-World: Programmatic World Modeling with Ontology-error-Prioritized Interactive Exploration",
+    "abstract": "Learning how an environment behaves from interaction is central to building agents that adapt to unfamiliar tasks. World models learned with deep networks are flexible but data-hungry and transfer poorly beyond their training distribution. Program-synthesized world models, written as source code by LLMs and refined through counterexample-guided inductive synthesis (CEGIS), are instead data-efficient and reusable, yet they have been demonstrated mainly on structured-state worlds with a given object vocabulary, and a single program search does not scale to pixel-rendered environments whose object structure must be hypothesized flexibly. We introduce OPINE-World, an LLM agent that learns an object-centric programmatic world model online from interaction. OPINE-World couples two cooperating agents in a loop of hypothesis and test, one acting in the environment and one synthesizing the model in code with replay verification and model-based planning, and it steers exploration with a Bayesian measure of object-type adequacy we call ontology error. We evaluate OPINE-World on ARC-AGI-3, a benchmark for skill-acquisition efficiency in which the object vocabulary, the goal, and the action semantics are withheld. OPINE-World solves 20 of 25 games without per-game training and reaches an action-efficiency score of 78.4 against the human baseline.",
+    "authors": [
+      "David Courtis",
+      "Wenhao Li",
+      "Scott Sanner"
+    ],
+    "published": "2026-07-01T23:04:47+00:00",
+    "updated": "2026-07-01T23:04:47+00:00",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2607.01531v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2607.01525v1",
+    "title": "Mean Field Reinforcement Learning",
+    "abstract": "This monograph provides an introduction to mean field reinforcement learning through the lens of Markov decision processes arising from large-population stochastic control with mean field interactions and common noise. Starting from the connection between multi-agent reinforcement learning and mean field control, it develops the probabilistic, mathematical, and control-theoretic framework needed to formulate representative-agent learning problems, analyze their relationship with finite-population systems, and study both general and linear-quadratic models. The presentation includes dynamic programming principles, propagation-of-chaos limits, and theoretical analyses of tabular Q-learning and policy-gradient methods. It also discusses numerical implementations, including tabular schemes and deep reinforcement learning methods such as deep deterministic policy gradient. The goal is to give readers a coherent bridge between mean field control theory and reinforcement learning methodology, emphasizing the mathematical structure of the problems and the design of tractable learning approaches for large stochastic populations.",
+    "authors": [
+      "René Carmona",
+      "Mathieu Laurière"
+    ],
+    "published": "2026-07-01T22:44:24+00:00",
+    "updated": "2026-07-01T22:44:24+00:00",
+    "categories": [
+      "math.OC",
+      "cs.LG",
+      "cs.MA",
+      "math.PR"
+    ],
+    "primary_category": "math.OC",
+    "pdf_url": "https://arxiv.org/pdf/2607.01525v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  }
+]

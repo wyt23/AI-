@@ -1,0 +1,313 @@
+[
+  {
+    "arxiv_id": "2606.23173v1",
+    "title": "Silicon Ring Based 64$\\times$100 GHz Wavelength Division Multiplexing filter",
+    "abstract": "Silicon-based wavelength division multiplexing (WDM) filters are essential for scaling optical communication capacity in data centers and telecommunications networks.However, extending silicon WDM systems beyond 32 channels with 100 GHz spacing poses significant challenges due to limitations in conventional filter architectures. Here we present the first silicon 64$\\times$100 GHz WDM filter by introducing a novel ring-Mach-Zehnder interferometer (MZI) cascade architecture. Our design utilizes third-order polynomial interconnected circular (TOPIC) bends to construct low-loss half-ring waveguides, facilitating an MZI configuration where the arm length difference is determined entirely by half of the ring structure. This approach ensures precise alignment between the MZI interference peaks and the ring resonator wavelengths, with the MZI FSR being exactly double that of the ring, eliminating the need for dynamic tuning between the MZI and the ring. We demonstrate the concept through a 16$\\times$400 GHz WDM filter with insertion loss of 1.3$\\pm$0.6 dB and channel isolation $\\geq$14.3 dB. The 64$\\times$100 GHz implementation, realized using a 4-channel interleaver followed by four 16$\\times$400 GHz WDM filter, achieves insertion loss of 3.2$\\pm$1.1 dB and channel isolation $\\geq$10.7 dB. This work opens new possibilities for high-density silicon photonic WDM systems, addressing the growing bandwidth demands of artificial intelligence and machine learning applications.",
+    "authors": [
+      "Q. Deng",
+      "A. Elshazly",
+      "M. Oktay",
+      "J. De Coster",
+      "R. Magdziak",
+      "C. Marchese",
+      "G. Lepage",
+      "D. Bode",
+      "H. Kobbi",
+      "H. K. Tyagi",
+      "J. R. Vaskasi",
+      "M. E. Filipcic",
+      "H. Sar",
+      "M. Chakrabarti",
+      "D. Velenis",
+      "P. Verheyen",
+      "P. Absil",
+      "F. Ferraro",
+      "Y. Ban",
+      "J. Van Campenhout"
+    ],
+    "published": "2026-06-22T11:11:31+00:00",
+    "updated": "2026-06-22T11:11:31+00:00",
+    "categories": [
+      "physics.optics"
+    ],
+    "primary_category": "physics.optics",
+    "pdf_url": "https://arxiv.org/pdf/2606.23173v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": "10.1021/acsphotonics.5c02668",
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.21542v1",
+    "title": "Phase Stable Integrated Delay Line Asymmetric Mach Zehnder Interferometers Enabled by High Efficiency 3 dB Couplers for Chip Scale QKD",
+    "abstract": "Precise temporal delay generation is a key requirement for asymmetric Mach-Zehnder interferometers (aMZIs) used in high-speed quantum key distribution (QKD) receivers. In this work, a compact integrated aMZI architecture based on a silicon nitride on silicon dioxide (Si3N4/SiO2) photonic platform is presented. A 3-dB directional coupler enabling accurate 50:50 power splitting at the 1550 nm telecommunication wavelength is designed and optimized. The coupling length is initially estimated from the effective index difference between the even and odd supermodes and subsequently refined using three-dimensional eigenmode expansion (EME) simulations.   The optimized structure employs single-mode Si3N4 waveguides with a cross section of 1 um x 0.4 um, providing a group index close to 2 and enabling accurate delay engineering. Spectral analysis demonstrates stable 3-dB power splitting across the C-band with insertion loss below 0.5 dB and negligible power imbalance, indicating high transmission efficiency and structural symmetry. An integrated Si3N4 aMZI delay line providing a 500 ps optical delay, corresponding to a 2 GHz free spectral range (FSR), is further demonstrated.   Simulations show nearly constant group delay across the 190-200 THz frequency range with sub-10 ps variation and a smooth, near-linear phase response. These characteristics enable interference visibility above 0.99, corresponding to an estimated quantum bit error rate (QBER) below 0.5 percent for gigahertz-rate time-bin QKD systems. The wideband linear phase behavior also indicates compatibility with wavelength division multiplexed (WDM) QKD architectures. The results confirm that the proposed Si3N4 integrated aMZI provides a low-loss, dispersion-controlled, and spectrally stable delay solution suitable for scalable chip-scale quantum photonic receivers.",
+    "authors": [
+      "Mahsa. Ghezelbash",
+      "Abdollah Eslami Majd"
+    ],
+    "published": "2026-06-19T15:41:20+00:00",
+    "updated": "2026-06-19T15:41:20+00:00",
+    "categories": [
+      "physics.optics",
+      "quant-ph"
+    ],
+    "primary_category": "physics.optics",
+    "pdf_url": "https://arxiv.org/pdf/2606.21542v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.11940v1",
+    "title": "Self-Pulsing Microring Resonator Networks for Bandwidth-Efficient Event Detection in an Optical Fiber Sensor",
+    "abstract": "The native processing of time-dependent signals from optical sensors by integrated photonic circuits can potentially bring significant advantages in terms of energy consumption, latency and processing power, as it allows skipping or reducing the use of fast digital electronics and directly exploiting optical degrees of freedom and parallelism. However, due to a short memory, optical operations usually struggle to directly process optical signals with relatively slow (<MHz) dynamics from optical sensors. In this work, we experimentally show that these limitations can be overcome by exploiting the self-pulsing dynamics in a microring resonator (MRR) network. In particular, we demonstrate that such dynamics can expand and retain information about perturbations sensed by a fiber sensor. This reduces the minimum sampling rate for the digitization of the sensor signal by at least one order of magnitude. The reduction is achieved by combining fiber sensing measurements at two different perturbation locations and frequencies with MRR network measurements at multiple output ports, input power levels and laser wavelengths. This work represents a first step in bridging time-dependent optical processing and optical sensing at sub-μs time scales.",
+    "authors": [
+      "Alessio Lugnan",
+      "Yonas Seifu Muanenda",
+      "Ilya Auslender",
+      "Stefano Biasi",
+      "Claudio J. Oton",
+      "Fabrizio Di Pasquale",
+      "Lorenzo Pavesi"
+    ],
+    "published": "2026-06-10T11:11:16+00:00",
+    "updated": "2026-06-10T11:11:16+00:00",
+    "categories": [
+      "physics.optics",
+      "physics.app-ph"
+    ],
+    "primary_category": "physics.optics",
+    "pdf_url": "https://arxiv.org/pdf/2606.11940v1",
+    "comment": "14 pages, 8 figure",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.01652v1",
+    "title": "Physics-Aware Linearized ADMM and Its Unrolling",
+    "abstract": "Recently, partial differential equations (PDEs) have been used to directly model the measurement process in signal processing, although their evaluation is costly. In this paper, we propose a novel alternating direction method of multipliers (ADMM)-based algorithm called physics-aware linearized ADMM (PA-LADMM) for inverse problems from PDE-based measurement processes. The key idea is the linearization of the subproblem with PDEs, leading to a cost-efficient update rule that calls only a PDE solver and its gradient evaluation per iteration. The algorithm has a theoretical convergence guarantee under certain conditions. In addition, we combine it with deep unfolding to unroll the PA-LADMM and train its internal parameters using supervised data. Two distinct experiments, compressed sensing with optical fiber communication and image restoration from noisy anisotropic diffusion, demonstrated the effectiveness of the proposed algorithms.",
+    "authors": [
+      "Satoshi Takabe",
+      "Shunta Arai",
+      "Tadashi Wadayama"
+    ],
+    "published": "2026-06-01T04:01:02+00:00",
+    "updated": "2026-06-01T04:01:02+00:00",
+    "categories": [
+      "eess.SP",
+      "cs.CV"
+    ],
+    "primary_category": "eess.SP",
+    "pdf_url": "https://arxiv.org/pdf/2606.01652v1",
+    "comment": "5 pages, 3 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.29999v1",
+    "title": "Nanoscopic Multiplexing Optical Data Storage via Chip Fabrication",
+    "abstract": "The accelerating growth of global data generation demands data storage platforms that offer high capacity, long lifespan, and low energy consumption beyond the limits of electronic memory technologies. Optical storage provides an attractive alternative. However, its density is fundamentally constrained by the optical diffraction limit and the limited scalability from the point-by-point laser writing, as well as thermal accumulation during high-speed writing. Here, we introduce a large-scale optical data storage scheme that is compatible with the progress in chip fabrication by combining electron-beam lithography (EBL) and ion implantation to deterministically encode high-density data. The approach achieves precise control of ion number and spatial distribution, enabling multi-bit grayscale encoding and wavelength division multiplexing with chip-scale patterning over millimeter areas. Wavelength-selective readout is performed using downconversion and upconversion fluorescence detection, allowing crosstalk-free retrieval of multiplexed data channels. We further develop a neural network-based super-resolution algorithm that reconstructs data beyond the diffraction limit, further increasing the effective storage density. Using this integrated framework, we achieve an optical data density of 10 Gbit/cm$^2$ with high fidelity. Our results establish a micro/nano-fabrication-compatible route to large-scale, high-density optical memory and provide a foundation for next-generation cold data optical storage technologies.",
+    "authors": [
+      "Junyu Guan",
+      "Quanshen Shen",
+      "Bowen Tong",
+      "Hanzhi Wang",
+      "Zeyu Gao",
+      "Hanyu Zhang",
+      "Jingyang Zhou",
+      "Zihua Chai",
+      "Dong Liu",
+      "Ya Wang",
+      "Kangwei Xia"
+    ],
+    "published": "2026-05-28T14:28:37+00:00",
+    "updated": "2026-05-28T14:28:37+00:00",
+    "categories": [
+      "physics.optics"
+    ],
+    "primary_category": "physics.optics",
+    "pdf_url": "https://arxiv.org/pdf/2605.29999v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.25818v1",
+    "title": "Hardware-Efficient and Performance-Enhanced Joint Pulse Shaping and Dispersion Compensation for Coherent Data Center Interconnects",
+    "abstract": "With the explosion of data traffic triggered by 5G/6G and Generative artificial intelligence, coherent optical communication is moving towards higher baud rates and more complex modulation formats. This leads to a significant increase in the computational complexity and power consumption of digital signal processing (DSP) at the transmitter and receiver ends, especially in the chromatic dispersion(CD) Compensation and low roll-off shaping filter modules. We propose a joint shaping filtering and CD compensation (JFS-CD) algorithm. This algorithm moves the CD compensation to the transmitter side and utilizes the characteristics of discrete fourier transform and the spectral features of shaping filtering for integrated processing. Aiming at the high peak-to-average power ratio (PAPR) problem caused by chromatic dispersion pre-compensation, we propose a low-complexity square boundary clipping algorithm(SBC). Simulation results show that, under the premise of maintaining unchanged performance, JFS-CD can reduce the real multiplication complexity by about 46%. Meanwhile, benefiting from the suppression of the effects of system nonlinearity and receiver IQ imbalance, the joint JFS-CD and SBC scheme improves the Q-factor by about 0.3 dB in experiments compared to the traditional post-chromatic dispersion compensation scheme. This research provides a highly potential transmitter DSP solution for next-generation low-power and high-performance data center interconnects (DCI).",
+    "authors": [
+      "Yukun Zhang",
+      "Xiaoxue Gong",
+      "Weigang Hou",
+      "Xu Zhang",
+      "Lei Guo"
+    ],
+    "published": "2026-05-25T13:14:52+00:00",
+    "updated": "2026-05-25T13:14:52+00:00",
+    "categories": [
+      "cs.IT",
+      "cs.NI"
+    ],
+    "primary_category": "cs.IT",
+    "pdf_url": "https://arxiv.org/pdf/2605.25818v1",
+    "comment": "4 pages,6 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.14481v1",
+    "title": "ML-assisted Subband Learned Digital Backpropagation for Nonlinearity Compensation in Wideband Optical Systems",
+    "abstract": "Digital backpropagation (DBP) is one of the most effective techniques for compensating nonlinear distortions in coherent optical fiber communication systems. However, its practical application to wideband transmission remains limited by high computational complexity caused by large channel memory and the requirement for fine spatial discretization. In this work, we propose a subband-based learned digital backpropagation (SbL-DBP) framework for wideband optical transmission systems. The received signal is decomposed into multiple subbands, enabling independent frequency-domain compensation of the chromatic dispersion with reduced effective channel memory and lower computational complexity. Nonlinear intra- and inter-subband interactions are addressed in the time domain using a trainable multi-input multi-output filtering structure. The parameters of the proposed framework are jointly optimized using end-to-end gradient-based learning. In addition, sparsification techniques are employed to remove insignificant coefficients and further reduce computational complexity. Numerical simulations of an 11$\\times$40~Gbaud WDM RRC-16QAM 20$\\times$100 km transmission system demonstrate that the proposed method provides a superior performance--complexity trade-off compared to conventional DBP and enhanced DBP. In the low- and medium-complexity regimes, SbL-DBP provides higher signal-to-noise ratio gains while requiring fewer propagation steps.",
+    "authors": [
+      "Evgeny Shevelev",
+      "Oleg Sidelnikov",
+      "Vitaly Danilko",
+      "Mikhail Fedoruk",
+      "Alexey Redyuk"
+    ],
+    "published": "2026-05-14T07:22:13+00:00",
+    "updated": "2026-05-14T07:22:13+00:00",
+    "categories": [
+      "physics.optics"
+    ],
+    "primary_category": "physics.optics",
+    "pdf_url": "https://arxiv.org/pdf/2605.14481v1",
+    "comment": "12 pages, 11 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.27963v1",
+    "title": "International Optical Clock Comparison Using the European Optical Fiber Network",
+    "abstract": "Optical clocks have achieved remarkable estimated fractional frequency uncertainties reaching the $10^{-18}$ level and below, enabling applications in fundamental physics, general relativity, and geodesy. However, the challenge of verifying the international consistency of optical clocks remains critical as efforts intensify toward redefining the SI second based on an optical transition or transitions. We report on a two-month international clock comparison campaign involving seven optical clocks in four national metrology institutes (INRIM, LNE-OP, NPL, and PTB) connected via the optical fiber network established in Europe. The campaign resulted in optical frequency ratios with uncertainties ranging from $7.7\\times10^{-18}$ to $6.1\\times10^{-17}$. Among the results, the $^{171}$Yb$^+$(E3) clocks at NPL and PTB demonstrated agreement within an uncertainty of $7.7\\times10^{-18}$, marking the first international verification of two independently developed optical clocks below one part in $10^{17}$. The operation of the $^{199}$Hg clock at LNE-OP (formerly LNE-SYRTE) resulted in frequency ratios with improved uncertainties with $^{171}$Yb$^+$(E3), $^{171}$Yb, and $^{87}$Sr optical clocks. These results provide input for the redefinition of the second and underscore how fiber-linked clock networks can advance metrology and scientific applications.",
+    "authors": [
+      "Marco Pizzocaro",
+      "Clara Zyskind",
+      "Anne Amy-Klein",
+      "Erik Benkler",
+      "Sebastien Bize",
+      "Davide Calonico",
+      "Etienne Cantin",
+      "Christian Chardonnet",
+      "Cecilia Clivati",
+      "Stefano Condio",
+      "E. Anne Curtis",
+      "Simone Donadello",
+      "Sören Dörscher",
+      "Chen-Hao Feng",
+      "Melina Filzinger",
+      "Jacques-Olivier Gaudron",
+      "Rachel M. Godun",
+      "Irene Goti",
+      "Ian R. Hill",
+      "Wei Huang",
+      "Nils Huntemann",
+      "Matthew Johnson",
+      "Joshua Klose",
+      "Jochen Kronjäger",
+      "Alexander Kuhl",
+      "Rodolphe Le Targat",
+      "Filippo Levi",
+      "Burghard Lipphardt",
+      "Christian Lisdat",
+      "Jerome Lodewyck",
+      "Olivier Lopez",
+      "Helen S. Margolis",
+      "Maxime Mazouth-Laurol",
+      "Alberto Mura",
+      "Benjamin Pointard",
+      "Paul-Eric Pottie",
+      "Matias Risaro",
+      "Billy I. Robertson",
+      "Marco Schioppo",
+      "Kilian Stahl",
+      "Martin Steinel",
+      "Alexandra Tofful",
+      "Mads Tønnes",
+      "Jacob Tunes"
+    ],
+    "published": "2026-04-30T14:56:20+00:00",
+    "updated": "2026-04-30T14:56:20+00:00",
+    "categories": [
+      "physics.atom-ph",
+      "physics.optics"
+    ],
+    "primary_category": "physics.atom-ph",
+    "pdf_url": "https://arxiv.org/pdf/2604.27963v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.20519v1",
+    "title": "Node-reduction through Joint Optimization of Input and Readout Layers in Photonic Reservoir Equalization",
+    "abstract": "Photonic reservoir computing is a machine learning paradigm in which a recurrent neural network remains fixed while only the output weights are trained. This makes it a well-suited approach for high-speed signal equalisation in optical communication systems, offering a trainable, low-power, and low-complexity solution. However, achieving strong performance typically requires relatively large network sizes, as learning is confined to the output layer. To address this, we investigate the role of trainable input mappings alongside conventional output weight optimisation. Across a range of short- and mid-reach IM/DD transmission scenarios, reaching up to 200 km for a 28 GBd NRZ signal, improvements of over two orders of magnitude in BER are achieved. This enables halving the network size while maintaining comparable performance. Furthermore, we show that this approach effectively extends the memory of the reservoir, resulting in over three orders of magnitude improvement in memory-intensive tasks. These results also show that starting at 16 nodes a performance of at least one to two magnitudes better than both a complexity matched FFE and a Volterra filter of second order are reached.",
+    "authors": [
+      "Ruben Van Assche",
+      "Sarah Masaad",
+      "Peter Bienstman"
+    ],
+    "published": "2026-04-22T13:00:24+00:00",
+    "updated": "2026-04-22T13:00:24+00:00",
+    "categories": [
+      "physics.optics"
+    ],
+    "primary_category": "physics.optics",
+    "pdf_url": "https://arxiv.org/pdf/2604.20519v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.18435v1",
+    "title": "Quasi-Constant Modulus Design for Nonlinearity-Tolerant Geometric Shaped Four Dimensional Modulation Format",
+    "abstract": "In this paper, the quasi-constant modulus (QCM) property is analyzed and leveraged in the design of nonlinearity-tolerant four-dimensional (4D) modulation formats. Accordingly, we propose a family of QCM-based quadrature amplitude modulation (QCM-QAM) constellations with high spectral efficiencies (SEs) of 9, 11, and 13 bit/4D-sym, respectively. The quasi-constant modulus design theoretically enhances tolerance to fiber nonlinearities. Meanwhile, QCM-QAM is evaluated in an unrepeatered wavelength-division multiplexing (WDM) system over both standard single-mode fiber (SSMF) and non-zero dispersion-shifted fiber (NZDSF). Across all SEs, QCM-QAM demonstrates robust nonlinear tolerance in both SSMF and NZDSF. This is evidenced by a consistent shift of the optimal launch power toward higher values and a significant improvement in effective signal-to-noise ratio (SNR). QCM-QAM also delivers generalized mutual information (GMI) gains of 0.22, 0.09, and 0.21 bit/4D-sym in SSMF, and 0.24, 0.10, and 0.22 bit/4D-sym, in NZDSF at the optimal transmission power, corresponding to the SEs of 9, 11, and 13 bit/4D-sym. Furthermore, QCM-QAM achieves transmission reach extensions of 1.6%, 0.9%, and 1.7% in SSMF, and 1.7%, 1.5%, and 1.8% in NZDSF, respectively, for the three SE levels.",
+    "authors": [
+      "Junzhe Xiao",
+      "Zekun Niu",
+      "Lyu Li",
+      "Minghui Shi",
+      "Weisheng Hu",
+      "Lilin Yi"
+    ],
+    "published": "2026-04-20T15:53:38+00:00",
+    "updated": "2026-04-20T15:53:38+00:00",
+    "categories": [
+      "eess.SP"
+    ],
+    "primary_category": "eess.SP",
+    "pdf_url": "https://arxiv.org/pdf/2604.18435v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "arxiv_id": "2606.04240v1",
+    "title": "Overview of the EReL@MIR 2025 Multimodal Document Retrieval Challenge (Track 1)",
+    "abstract": "Retrieval over visually-rich documents, pages that interleave text with figures, tables, and charts, is essential for multimodal retrieval-augmented generation, yet most retrievers still discard the visual channel. The \\emph{Multimodal Document Retrieval Challenge}, Track~1 of the MIR Challenge at the first EReL@MIR workshop, co-located with The Web Conference 2025, asks participants to build a \\emph{single} retrieval system that handles two complementary regimes: closed-set document page retrieval within long documents from a text query (MMDocIR), and open-domain retrieval of Wikipedia-style passages from an image or image-plus-text query (M2KR). Systems are ranked by the macro-average of mean Recall@$\\{1,3,5\\}$ over the two tasks. The challenge drew 455 entrants and 586 submissions across 22 teams. This report describes the challenge design, datasets, and evaluation protocol; reports the final standings; and analyses the three winning teams' systems. All three build on decoder-based Multimodal-LLM embedders from the Qwen2-VL family rather than on CLIP-style encoders, and differ chiefly in whether they reach the top through fine-tuned ensembles, training-free multi-route fusion with a strong vision-language re-ranker, or zero-shot late interaction. The training-free system finished within $0.1$ point of the fine-tuned winner.",
+    "authors": [
+      "Jingbiao Mei"
+    ],
+    "published": "2026-06-02T21:39:32+00:00",
+    "updated": "2026-06-02T21:39:32+00:00",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2606.04240v1",
+    "comment": "MDR Challenge Report at WWW2025",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.04231v1",
+    "title": "MM-BizRAG: Rethinking Multimodal Retrieval-Augmented Generation for General Purpose Enterprise Q&A",
+    "abstract": "Recent advances in multimodal retrieval-augmented generation (MM-RAG) have shifted toward minimal parsing, relying on page-level images for producing retriever embeddings and for answer generation. While efficient, this trend often neglects explicit handling of the rich, structured information in complex enterprise documents, instead depending on pre-trained embeddings or vision-language models to implicitly capture such structure. In this work, we take a more direct approach: MM-BizRAG proactively extracts and represents document structure via a document structure-aware split that dynamically routes documents through orientation-specific ingestion pipelines, applying explicit layout-aware parsing for vertically structured documents (e.g., reports) and holistic page-level representations for horizontally structured documents (e.g., slide decks). A unified LLM-driven artifact transformation pipeline with placeholder-based positional alignment preserves natural reading order, while inference-time multimodal assembly decouples retrieval representations from generation context, enabling richer, more grounded answers without any finetuning requirement. Through experiments on a large, heterogeneous enterprise dataset and two public benchmarks (SlideVQA and FinRAGBench-V), MM-BizRAG consistently outperforms state-of-the-art vision-centric baselines by up to 32% points, with especially strong gains on report-style layouts. Furthermore, we introduce FastRAGEval, a single-call LLM Judge metric for fine-grained generative recall that halves RAGChecker's cost while achieving stronger human alignment.",
+    "authors": [
+      "Hanoz Bhathena",
+      "Parin Rajesh Jhaveri",
+      "Rohan Mittal",
+      "Prateek Singh",
+      "Aymen Kallala",
+      "Rachneet Kaur",
+      "Yiqiao Jin",
+      "Zhen Zeng",
+      "Adwait Ratnaparkhi",
+      "Denis Kochedykov"
+    ],
+    "published": "2026-06-02T21:31:47+00:00",
+    "updated": "2026-06-02T21:31:47+00:00",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2606.04231v1",
+    "comment": "Accepted at ACL 2026 (Industry Track)",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.01737v1",
+    "title": "TrafficRAG: A Multimodal RAG Framework for Traffic Accident Liability Determination",
+    "abstract": "Traffic accident liability analysis is a critical yet challenging task in intelligent transportation and legal assistance. Existing methods often suffer from low efficiency, subjective judgment, and inconsistent analysis results. Meanwhile, large language models are constrained by noisy video inputs and insufficient legal domain knowledge. To address these issues, this work presents TrafficRAG, a multimodal retrieval-augmented framework for automated traffic accident analysis and report generation. Specifically, the proposed framework first adopts a vision-language model to produce structured textual descriptions of accident scenarios, which serve as accurate retrieval queries. Based on these textual queries, a hybrid retrieval strategy integrating BM25 sparse retrieval and dense embedding retrieval is employed to fetch relevant traffic regulations and similar historical cases. Finally, the large language model incorporates retrieved legal knowledge and multimodal accident evidence for comprehensive reasoning, and generates standardized, legally grounded liability analysis reports. Extensive experiments show that TrafficRAG consistently outperforms baseline methods, achieving 77.32% Legal Norm Adaptation Accuracy, 81.71% Factual Faithfulness, and a Liability Ratio MAE of 5.48%. The results validate that integrating multimodal factual evidence with legal clauses via retrieval augmentation can effectively improve the reliability and accuracy of traffic accident liability determination.",
+    "authors": [
+      "Xu Li",
+      "Zedong Fu",
+      "Xinyi Li",
+      "Xun Han"
+    ],
+    "published": "2026-06-01T06:01:04+00:00",
+    "updated": "2026-06-01T06:01:04+00:00",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "pdf_url": "https://arxiv.org/pdf/2606.01737v1",
+    "comment": "12 pages, 3 figures, accepted at ICANN 2026",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.29956v1",
+    "title": "Uncertainty Quantification for Multimodal Retrieval Augmented Generation",
+    "abstract": "Retrieval Augmented Generation (RAG) improves the question answering capabilities of Large Language Models (LLMs) by incorporating external knowledge and has recently been extended to multimodal settings through Vision-Language Models (VLMs) that integrate visual and textual information. Despite these advances, generated answers can still be incorrect or misleading. Uncertainty Quantification (UQ) methods aim to estimate the reliability of model outputs, but most existing approaches are designed for text-only models and perform poorly in multimodal RAG scenarios. A key challenge is capturing uncertainty arising from multiple stages of the pipeline, including retrieval, visual understanding, and generation. In this work, we show that modeling uncertainty using multimodal and retrieval-aware probability signals improves estimation in multimodal RAG systems. We introduce LeMUQ, a Learnable Multimodal UQ method that analyzes token probabilities under input modifications, such as removing modalities or retrieved context. By encoding these signals as probability tokens and processing them with a finetuned model, our approach captures interactions between modalities and retrieval. Experiments across datasets, retrievers, and VLMs show consistent improvements over baseline and finetuned UQ methods. Our proposed LeMUQ increases the AUROC metric by 3.8% on average. Additionally, our method shows strong generalization performance across different retrieval setups and datasets with mixed results when transferring across different VLMs. Our findings highlight the importance of modeling multimodal uncertainty and provide a step toward more reliable and safer multimodal RAG systems. Code is available on GitHub.",
+    "authors": [
+      "Simon Binz",
+      "Heydar Soudani",
+      "Faegheh Hasibi"
+    ],
+    "published": "2026-05-28T14:00:32+00:00",
+    "updated": "2026-05-28T14:00:32+00:00",
+    "categories": [
+      "cs.IR"
+    ],
+    "primary_category": "cs.IR",
+    "pdf_url": "https://arxiv.org/pdf/2605.29956v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.26641v1",
+    "title": "OmniRetriever: Any-to-Any Audio-Video-Text Retrieval via Fusion-as-Teacher Distillation",
+    "abstract": "Unified multimodal embedding spaces have become the standard interface for cross-modal retrieval and multimodal RAG, and recent audio-video-text (AVT) encoders extend this setting to three modalities. Such encoders can produce a joint (T,V,A) embedding whenever all three modalities are available, but standard pairwise InfoNCE objectives leave this signal unused during training. We close this gap with fusion-as-teacher distillation, which treats a stop-gradient copy of the fused embedding as a teacher signal for the single-modal embeddings, paired with a Tuple-InfoNCE term that supervises the fused embedding directly. We instantiate this objective as OmniRetriever-7B. Across six zero-shot retrieval benchmarks, OmniRetriever-7B surpasses the closed-source Gemini Embedding 2 by 13.3-18.0 R@1 on Clotho and SoundDescs, and reaches the contemporary zero-shot specialist band of open video-text encoders on MSR-VTT and MSVD. To stress-test joint representations, we further release OmniRetriever-Bench, a 12-direction AVT retrieval benchmark totaling 3782 triples; on it OmniRetriever-7B attains AVG-all 34.84, improving over Gemini Embedding 2 by 1.72 and over the best prior open-source AVT method by 8.03.",
+    "authors": [
+      "Yunze Liu",
+      "Chi-Hao Wu",
+      "Enmin Zhou",
+      "Junxiao Shen"
+    ],
+    "published": "2026-05-26T07:26:23+00:00",
+    "updated": "2026-05-26T07:26:23+00:00",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2605.26641v1",
+    "comment": "https://yunzeliu.github.io/OmniRetriever/",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2605.15019v1",
+    "title": "From Scenes to Elements: Multi-Granularity Evidence Retrieval for Verifiable Multimodal RAG",
+    "abstract": "Multimodal Retrieval-Augmented Generation (RAG) systems retrieve evidence at coarse granularities (entire images or scenes), creating a mismatch with fine-grained user queries and making failures unverifiable. We introduce GranuVistaVQA, a multimodal benchmark featuring real-world landmarks with element-level annotations across multiple viewpoints, capturing the partial observation challenge where individual images contain only subsets of entities. We further propose GranuRAG, a multi-granularity framework that treats visual elements as first-class retrieval units through three stages: element-level detection and classification, multi-granularity cross-modal alignment for evidence retrieval, and attribution-constrained generation. By grounding retrieval at the element level rather than relying on implicit attention, our approach enables transparent error diagnosis. Experiments demonstrate that GranuRAG achieves up to 29.2% improvement over six strong baselines for this task.",
+    "authors": [
+      "Guanhua Chen",
+      "Chuyue Huang",
+      "Yutong Yao",
+      "Shudong Liu",
+      "Xueqing Song",
+      "Lidia S. Chao",
+      "Derek F. Wong"
+    ],
+    "published": "2026-05-14T16:20:02+00:00",
+    "updated": "2026-05-14T16:20:02+00:00",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2605.15019v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  }
+]

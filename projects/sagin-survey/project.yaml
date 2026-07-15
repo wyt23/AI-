@@ -1,0 +1,57 @@
+topic: 'Space-Air-Ground Integrated Networks: A Comprehensive Survey'
+arxiv:
+  search_terms:
+  - Space-air-ground integrated network
+  - SAGIN
+  - Integrated satellite-terrestrial network
+  - Airborne network
+  - UAV communication
+  - Satellite communication
+  - Heterogeneous network
+  - 6G network
+  - Low Earth orbit satellite network
+  categories:
+  - physics.optics
+  - eess.SP
+  - cs.IT
+  - cs.NI
+  years_back: 2
+  batch_size: 80
+  request_delay: 4.0
+  target_papers: 10
+output:
+  raw_papers: data/papers_raw.json
+  paper_cards: data/paper_cards.jsonl
+  taxonomy: output/taxonomy.md
+  comparison_table: output/comparison_table.csv
+  weekly_digest: output/weekly_digest.md
+  log_dir: logs
+  db_path: database/papers.db
+  outputs_dir: outputs
+incremental:
+  last_fetch_file: data/.last_fetch
+  lookback_days: 365
+  auto_merge: true
+html_fetch:
+  enabled: false
+  max_papers_per_run: 30
+  timeout: 15
+  request_delay: 2.0
+  new_papers_only: true
+proxy:
+  http: ''
+  https: ''
+mock:
+  enabled: false
+  paper_count: 25
+project:
+  slug: sagin-survey
+  name: SAGIN Survey
+  created_at: '2026-06-08T01:17:28.377292+00:00'
+  updated_at: '2026-06-08T01:17:28.442418+00:00'
+automation:
+  enabled: false
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-v4-flash

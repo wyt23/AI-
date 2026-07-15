@@ -1,0 +1,133 @@
+{
+  "category_trend": {
+    "2025": {
+      "Wavelength-Division Multiplexing": 1,
+      "Coherent Optical Modulation": 1,
+      "Optical Frequency Comb Phase Noise Measurement": 1,
+      "Nonlinear fiber optics and analog gravity": 1,
+      "Optical Fiber Alternatives for Rural Broadband": 1,
+      "Fiber Laser Solitons": 1,
+      "Optical Fiber Computing": 1,
+      "Optical Fiber Communication / Mode Demultiplexing": 1,
+      "自由空间光通信": 1,
+      "多传感器SLAM数据集": 1,
+      "光纤对准与传感": 1
+    },
+    "2026": {
+      "光纤通信中的压缩感知": 1,
+      "Analog Radio-over-Fiber (A-RoF) for uplink": 1,
+      "Optical Data Storage": 1,
+      "光纤成像": 1,
+      "Fiber-Optic Transmission": 1,
+      "Optical Fiber Devices and Components": 1,
+      "集成光学激光器与光纤传感": 1,
+      "Nonlinearity Compensation in Wideband Optical Fiber Communications": 1,
+      "光纤量子通信": 1,
+      "Fiber-optic multi-parameter sensing": 1,
+      "Fiber-Integrated Quantum Photonics": 1,
+      "光纤时间频率传递": 1,
+      "分布式光纤传感": 1,
+      "Fiber-Optic Temperature Sensing": 1,
+      "Optical Fiber Communication Modulation": 1,
+      "光纤通信中的噪声消除": 1,
+      "Fiber-Optic Nonlinearity Modeling": 1,
+      "Distributed Acoustic Sensing for Fiber-Optic Mapping": 1,
+      "多波长光纤激光器": 1,
+      "Quantum Optical Communications": 1,
+      "Fiber-based Quantum Communication": 1,
+      "Optical Fiber Applications in Computing": 1,
+      "Coherent Optical Communication for LEO Satellite": 1,
+      "optical fiber fronthaul network planning": 1,
+      "Fiber-optic analogue gravity": 1,
+      "光纤链路监测": 1,
+      "相干光通信与非线性补偿": 1,
+      "Photonic Reservoir Computing": 1,
+      "光纤通信、光互连、共封装光学": 1,
+      "Photonic Neuromorphic Computing": 1,
+      "Optical fiber resonators": 1,
+      "无线接入网光纤部署": 1,
+      "光纤电缆设计中的光子结构优化": 1,
+      "集成光学接收器 / 波分复用光互连": 1,
+      "Fiber-optic biosensing": 1,
+      "光纤非线性效应建模": 1,
+      "Fiber-optic sensing": 1,
+      "Optical Computing with WDM": 1,
+      "Optical Fiber Fronthaul Scheduling": 1
+    }
+  },
+  "innovation_distribution": {
+    "应用场景拓展创新": 26,
+    "系统设计创新": 25,
+    "架构创新": 9,
+    "方法创新": 6,
+    "效率与可扩展性创新": 5,
+    "算法创新": 4,
+    "训练/微调范式创新": 3,
+    "理论分析创新": 1,
+    "技术方法创新": 1,
+    "应用场景拓展": 1,
+    "device design innovation": 1,
+    "cold-processing technique innovation": 1,
+    "量子态合成方法创新": 1,
+    "高维纠缠态生成": 1,
+    "光纤量子网络应用": 1,
+    "安全与鲁棒性创新": 1,
+    "调制格式设计创新": 1,
+    "非线性容限优化": 1,
+    "理论创新": 1,
+    "模型创新": 1,
+    "理论推导创新": 1,
+    "算法设计创新": 1,
+    "制造方法创新": 1,
+    "器件性能提升": 1,
+    "结构优化创新": 1,
+    "模型/理论创新": 1,
+    "非线性损伤建模": 1,
+    "机理创新": 1,
+    "调度创新": 1,
+    "调制方案创新": 1,
+    "测量与表征方法创新": 1,
+    "数据集与基准创新": 1
+  },
+  "summary": {
+    "total_papers": 50,
+    "years": [
+      "2025",
+      "2026"
+    ],
+    "yearly_total": {
+      "2025": 11,
+      "2026": 39
+    },
+    "dominant_categories": {
+      "2025": [
+        {
+          "category": "Wavelength-Division Multiplexing",
+          "count": 1
+        },
+        {
+          "category": "Coherent Optical Modulation",
+          "count": 1
+        },
+        {
+          "category": "Optical Frequency Comb Phase Noise Measurement",
+          "count": 1
+        }
+      ],
+      "2026": [
+        {
+          "category": "光纤通信中的压缩感知",
+          "count": 1
+        },
+        {
+          "category": "Analog Radio-over-Fiber (A-RoF) for uplink",
+          "count": 1
+        },
+        {
+          "category": "Optical Data Storage",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

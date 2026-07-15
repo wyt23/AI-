@@ -1,0 +1,26 @@
+# 过滤本地开发环境
+.idea/
+.venv/
+__pycache__/
+.DS_Store
+
+# 过滤密钥和本地运行状态
+.env
+.env.*
+!.env.example
+.app_state.json
+.pipeline_jobs/
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# 过滤日志和临时产物
+logs/
+output/*
+!output/.gitkeep 
+
+# 保留课程演示所需的静态样例数据，其他临时数据默认忽略
+data/*
+!data/.gitkeep
+!data/paper_cards.jsonl
+!data/papers_raw.json

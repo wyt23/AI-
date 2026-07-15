@@ -1,0 +1,125 @@
+[
+  {
+    "arxiv_id": "2605.06929v1",
+    "title": "Physics-Based Flow Matching for Full-Field Prediction of Silicon Photonic Devices",
+    "abstract": "Designing photonic integrated circuits requires accurate electromagnetic field simulations, which remain computationally expensive even for simple device geometries. We present PIC-Flow, a generative neural surrogate that predicts electromagnetic field distributions for photonic devices given their geometry and operating wavelength as an alternative to costly finite-difference time-domain (FDTD) simulations. Our approach combines three key ideas: (i) conditional flow matching as the generative framework, learning a velocity field that transports Gaussian noise to physically valid field solutions; (ii) a real-valued U-Net operating on split real and imaginary field channels; and (iii) physics-constrained training through a Helmholtz residual loss enforcing $\\nabla^2 E_z + k_0^2 \\varepsilon E_z = 0$. We introduce an interface-aware masking scheme for the Helmholtz residual that excludes dielectric boundary pixels where finite-difference stencil errors dominate, yielding a physically meaningful compliance metric. The data set consists of 22,500 ground-truth FDTD simulations split evenly between multimode interferometers, Y-branches, and directional couplers at $λ=1.55\\,μ$m in an 80/10/10 split between training, validation, and test sets. We evaluate ablations on the network against the held out test devices and also show that the model generalizes to held out device classes such as S-bends, tapers, and cascaded Y-branches. Rather than a drop-in replacement for FDTD, this work establishes a foundation that, with broader data coverage, more compute, and further training optimization, could scale toward broadband, device-agnostic field prediction with dramatically improved runtime for rapid design-space exploration of complex photonic devices and circuits.",
+    "authors": [
+      "Joseph Quaratiello",
+      "Anthony Rizzo"
+    ],
+    "published": "2026-05-07T20:40:24+00:00",
+    "updated": "2026-05-07T20:40:24+00:00",
+    "categories": [
+      "physics.optics",
+      "cs.LG"
+    ],
+    "primary_category": "physics.optics",
+    "pdf_url": "https://arxiv.org/pdf/2605.06929v1",
+    "comment": "11 pages, 4 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.24880v1",
+    "title": "Monitoring exposure-length variations in submarine power cables using distributed fiber-optic sensing",
+    "abstract": "This study proposes an anomaly-detection framework for monitoring exposure-length variations in submarine free-span cables using Distributed Acoustic Sensing (DAS), which is one of the distributed fiber-optic sensing technologies. To address environmental variability and limited training data in offshore environments, a regression-based feature extraction method was introduced to derive low-dimensional latent representations that retain exposure length-dependent vibration characteristics while suppressing environmental influences. The extracted features were used for one-class Support Vector Machine (SVM)-based anomaly detection. The proposed framework was evaluated through wave-tank experiments with exposure lengths ranging from 2 to 10 m. Experimental results showed that anomaly scores decreased approximately monotonically with increasing exposure-length change, exhibiting a strong correlation ($r = -0.83$). The binary classification achieved an F1 score of 0.82 despite training with only small-sample datasets. These findings demonstrate that exposure-length variations can be reliably detected under severe data limitations, supporting the potential of DAS-based cable condition monitoring.",
+    "authors": [
+      "Sakiko Mishima",
+      "Yoshiyuki Yajima",
+      "Noriyuki Tonami",
+      "Tomoyuki Hino",
+      "Shugo Aibe",
+      "Junichiro Saikawa",
+      "Koji Mizuguchi"
+    ],
+    "published": "2026-04-27T18:06:02+00:00",
+    "updated": "2026-04-27T18:06:02+00:00",
+    "categories": [
+      "eess.SP",
+      "cs.LG",
+      "physics.soc-ph"
+    ],
+    "primary_category": "eess.SP",
+    "pdf_url": "https://arxiv.org/pdf/2604.24880v1",
+    "comment": "11 pages, 5 figures, accepted in the IOP Journal of Physics: Conference Series, and presented in WindEurope Annual Event 2026",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.06732v1",
+    "title": "Extraction of linearized models from pre-trained networks via knowledge distillation",
+    "abstract": "Recent developments in hardware, such as photonic integrated circuits and optical devices, are driving demand for research on constructing machine learning architectures tailored for linear operations. Hence, it is valuable to explore methods for constructing learning machines with only linear operations after simple nonlinear preprocessing. In this study, we propose a framework to extract a linearized model from a pre-trained neural network for classification tasks by integrating Koopman operator theory with knowledge distillation. Numerical demonstrations on the MNIST and the Fashion-MNIST datasets reveal that the proposed model consistently outperforms the conventional least-squares-based Koopman approximation in both classification accuracy and numerical stability.",
+    "authors": [
+      "Fumito Kimura",
+      "Jun Ohkubo"
+    ],
+    "published": "2026-04-08T06:53:39+00:00",
+    "updated": "2026-04-08T06:53:39+00:00",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2604.06732v1",
+    "comment": "9 pages, 5 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2604.03345v1",
+    "title": "Hardware-Oriented Inference Complexity of Kolmogorov-Arnold Networks",
+    "abstract": "Kolmogorov-Arnold Networks (KANs) have recently emerged as a powerful architecture for various machine learning applications. However, their unique structure raises significant concerns regarding their computational overhead. Existing studies primarily evaluate KAN complexity in terms of Floating-Point Operations (FLOPs) required for GPU-based training and inference. However, in many latency-sensitive and power-constrained deployment scenarios, such as neural network-driven non-linearity mitigation in optical communications or channel state estimation in wireless communications, training is performed offline and dedicated hardware accelerators are preferred over GPUs for inference. Recent hardware implementation studies report KAN complexity using platform-specific resource consumption metrics, such as Look-Up Tables, Flip-Flops, and Block RAMs. However, these metrics require a full hardware design and synthesis stage that limits their utility for early-stage architectural decisions and cross-platform comparisons. To address this, we derive generalized, platform-independent formulae for evaluating the hardware inference complexity of KANs in terms of Real Multiplications (RM), Bit Operations (BOP), and Number of Additions and Bit-Shifts (NABS). We extend our analysis across multiple KAN variants, including B-spline, Gaussian Radial Basis Function (GRBF), Chebyshev, and Fourier KANs. The proposed metrics can be computed directly from the network structure and enable a fair and straightforward inference complexity comparison between KAN and other neural network architectures.",
+    "authors": [
+      "Bilal Khalid",
+      "Pedro Freire",
+      "Sergei K. Turitsyn",
+      "Jaroslaw E. Prilepsky"
+    ],
+    "published": "2026-04-03T10:18:05+00:00",
+    "updated": "2026-04-03T10:18:05+00:00",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2604.03345v1",
+    "comment": "This work has been submitted to the IEEE for possible publication",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2603.13903v1",
+    "title": "Distributed Acoustic Sensing for Urban Traffic Monitoring: Spatio-Temporal Attention in Recurrent Neural Networks",
+    "abstract": "Effective urban traffic monitoring is essential for improving mobility, enhancing safety, and supporting sustainable cities. Distributed Acoustic Sensing (DAS) enables large-scale traffic observation by transforming existing fiber-optic infrastructure into dense arrays of vibration sensors. However, modeling the high-resolution spatio-temporal structure of DAS data for reliable traffic event recognition remains challenging. This study presents a real-world DAS-based traffic monitoring experiment conducted in Granada, Spain, where vehicles cross a fiber deployed perpendicular to the roadway. Recurrent neural networks (RNNs) are employed to model intra- and inter-event temporal dependencies. Spatial and temporal attention mechanisms are systematically integrated within the RNN architecture to analyze their impact on recognition performance, parameter efficiency, and interpretability. Results show that an appropriate and complementary placement of attention modules improves the balance between accuracy and model complexity. Attention heatmaps provide physically meaningful interpretations of classification decisions by highlighting informative spatial locations and temporal segments. Furthermore, the proposed SA-bi-TA configuration demonstrates spatial transferability, successfully recognizing traffic events at sensing locations different from those used during training, with only moderate performance degradation. These findings support the development of scalable and interpretable DAS-based traffic monitoring systems capable of operating under heterogeneous urban sensing conditions.",
+    "authors": [
+      "Izhan Fakhruzi",
+      "Manuel Titos",
+      "Carmen Benítez",
+      "Luz García"
+    ],
+    "published": "2026-03-14T11:30:39+00:00",
+    "updated": "2026-03-14T11:30:39+00:00",
+    "categories": [
+      "cs.LG",
+      "cs.SD"
+    ],
+    "primary_category": "cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2603.13903v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  }
+]

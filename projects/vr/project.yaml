@@ -1,0 +1,56 @@
+topic: VR和具身智能联合研究
+arxiv:
+  search_terms:
+  - VR和具身智能联合研究
+  - embodied artificial intelligence
+  - vision-language-action model
+  - vision-language navigation
+  - robotic manipulation
+  - robot learning
+  - embodied multimodal learning
+  - VR和具身智能联合研究 survey
+  categories:
+  - cs.RO
+  - cs.AI
+  - cs.CV
+  - cs.LG
+  years_back: 2
+  batch_size: 80
+  request_delay: 4.0
+  target_papers: 10
+output:
+  raw_papers: data/papers_raw.json
+  paper_cards: data/paper_cards.jsonl
+  taxonomy: output/taxonomy.md
+  comparison_table: output/comparison_table.csv
+  weekly_digest: output/weekly_digest.md
+  log_dir: logs
+  db_path: database/papers.db
+  outputs_dir: outputs
+incremental:
+  last_fetch_file: data/.last_fetch
+  lookback_days: 365
+  auto_merge: true
+html_fetch:
+  enabled: false
+  max_papers_per_run: 30
+  timeout: 15
+  request_delay: 2.0
+  new_papers_only: true
+proxy:
+  http: ''
+  https: ''
+mock:
+  enabled: false
+  paper_count: 25
+project:
+  slug: vr
+  name: VR和具身智能联合研究
+  created_at: '2026-06-08T00:28:33.291099+00:00'
+  updated_at: '2026-06-08T00:44:38.086776+00:00'
+automation:
+  enabled: false
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-v4-flash

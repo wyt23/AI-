@@ -1,0 +1,55 @@
+topic: Multimodal Learning in Embodied AI
+arxiv:
+  search_terms:
+  - multimodal embodied AI
+  - vision-language navigation
+  - robotic manipulation with vision and language
+  - embodied multimodal learning
+  - cross-modal reasoning in robotics
+  - multimodal sensor fusion for robots
+  - language-guided robotics
+  - visual grounding for manipulation
+  categories:
+  - cs.AI
+  - cs.CV
+  - cs.MM
+  - cs.LG
+  years_back: 2
+  batch_size: 80
+  request_delay: 4.0
+output:
+  raw_papers: data/papers_raw.json
+  paper_cards: data/paper_cards.jsonl
+  taxonomy: output/taxonomy.md
+  comparison_table: output/comparison_table.csv
+  weekly_digest: output/weekly_digest.md
+  log_dir: logs
+  db_path: database/papers.db
+  outputs_dir: outputs
+incremental:
+  last_fetch_file: data/.last_fetch
+  lookback_days: 90
+  auto_merge: true
+html_fetch:
+  enabled: false
+  max_papers_per_run: 30
+  timeout: 15
+  request_delay: 2.0
+  new_papers_only: true
+proxy:
+  http: ''
+  https: ''
+mock:
+  enabled: false
+  paper_count: 25
+project:
+  slug: survey
+  name: 多模态具身智能
+  created_at: '2026-06-07T18:48:17.373447+00:00'
+  updated_at: '2026-06-07T18:48:17.382588+00:00'
+automation:
+  enabled: false
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-v4-flash

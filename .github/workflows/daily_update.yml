@@ -1,0 +1,64 @@
+name: Weekly ArXiv Survey
+
+# 1. 触发条件
+on:
+  schedule:
+    - cron: '0 0 * * 1' # 定时任务：每周一 UTC 时间 0 点执行
+  workflow_dispatch: # 魔法按钮：允许你在网页上手动点击运行测试
+
+# 2. 运行环境与步骤
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest # 分配一台最新的 Ubuntu 虚拟服务器
+    
+    # 赋予机器人提交更新文件的权限
+    permissions:
+      contents: write
+
+    steps:
+    # 步骤 A：拉取仓库代码
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    # 步骤 B：安装 Python 环境
+    - name: Set up Python 3.10
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.10'
+
+    # 步骤 C：安装全组汇总的第三方库
+    - name: Install Dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+  # 步骤 D：按顺序运行全自动流水线
+    - name: Run Data Pipeline
+      env: 
+        DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        DEEPSEEK_BASE_URL: "https://api.deepseek.com"
+        DEEPSEEK_MODEL: "deepseek-v4-flash"
+        REASONING_MODEL: "deepseek-v4-flash"
+      run: |
+        # 1. 第一棒 (数据工程)：抓取最新论文并增强摘要
+        python fetch_arxiv.py --incremental --summary
+        
+        # 2. 第二棒 (LLM工程)：结构化提取 11 个核心字段
+        python generate_cards.py
+        
+        # 3. 第三/四棒集成 (高级分析引擎)：动态聚类、提炼研究空白、生成四宫格图表
+        python cluster_analysis.py
+        
+        # 4. 架构师 (数据总线)：把上面生成的数据装载进数据库，供前端 app.py 读取
+        python database/db_manager.py
+        
+    # 步骤 E：自动把新生成的数据和图表提交回仓库
+    - name: Commit and Push Changes
+      run: |
+        git config --local user.email "action@github.com"
+        git config --local user.name "GitHub Action Bot"
+        git pull origin main
+        # 将产生新数据的文件夹添加到暂存区
+        git add data/ outputs/ 
+        git commit -m "Auto-update weekly survey data" || echo "No changes to commit"
+        git push origin main

@@ -1,0 +1,56 @@
+{
+  "category_trend": {
+    "2026": {
+      "Wavelength Division Multiplexing filters": 1,
+      "Chip-scale integrated photonics for quantum key distribution": 1,
+      "Optical Fiber Sensing": 1,
+      "Optical fiber communication signal processing": 1,
+      "Optical Data Storage": 1,
+      "Transmitter DSP for Coherent DCI": 1,
+      "Nonlinearity Compensation": 1,
+      "Fiber-Connected Optical Clock Comparison": 1,
+      "Optical Communication Equalization": 1,
+      "光纤通信调制格式设计": 1
+    }
+  },
+  "innovation_distribution": {
+    "系统设计创新": 4,
+    "应用场景拓展创新": 3,
+    "架构创新": 2,
+    "训练/微调范式创新": 2,
+    "Architecture innovation": 1,
+    "Application scenario expansion": 1,
+    "算法创新": 1,
+    "算法设计创新": 1,
+    "方法论创新": 1,
+    "效率与可扩展性创新": 1,
+    "调制格式设计创新": 1,
+    "非线性容忍优化": 1,
+    "几何整形创新": 1
+  },
+  "summary": {
+    "total_papers": 10,
+    "years": [
+      "2026"
+    ],
+    "yearly_total": {
+      "2026": 10
+    },
+    "dominant_categories": {
+      "2026": [
+        {
+          "category": "Wavelength Division Multiplexing filters",
+          "count": 1
+        },
+        {
+          "category": "Chip-scale integrated photonics for quantum key distribution",
+          "count": 1
+        },
+        {
+          "category": "Optical Fiber Sensing",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

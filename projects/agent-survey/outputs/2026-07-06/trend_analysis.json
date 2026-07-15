@@ -1,0 +1,56 @@
+{
+  "category_trend": {
+    "2026": {
+      "Benchmarking": 1,
+      "Multi-Agent Activity Recognition": 1,
+      "Testing for LLM-based Agents": 1,
+      "Memory Consolidation for Agents": 1,
+      "Multi-agent System for 3D Scene Generation": 1,
+      "贝叶斯强化学习": 1,
+      "Multi-Agent Deliberation": 1,
+      "多智能体系统耦合分析": 1,
+      "World Models": 1,
+      "Multi-Agent Reinforcement Learning": 1
+    }
+  },
+  "innovation_distribution": {
+    "评测方法创新": 3,
+    "系统设计创新": 3,
+    "交互与智能体协同创新": 3,
+    "数据集与基准创新": 2,
+    "架构创新": 2,
+    "推理/规划策略创新": 2,
+    "效率与可扩展性创新": 1,
+    "多模态建模创新": 1,
+    "多智能体协同创新": 1,
+    "算法创新": 1,
+    "贝叶斯强化学习方法": 1,
+    "理论框架创新": 1,
+    "学习算法创新": 1
+  },
+  "summary": {
+    "total_papers": 10,
+    "years": [
+      "2026"
+    ],
+    "yearly_total": {
+      "2026": 10
+    },
+    "dominant_categories": {
+      "2026": [
+        {
+          "category": "Benchmarking",
+          "count": 1
+        },
+        {
+          "category": "Multi-Agent Activity Recognition",
+          "count": 1
+        },
+        {
+          "category": "Testing for LLM-based Agents",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

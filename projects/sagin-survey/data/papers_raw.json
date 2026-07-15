@@ -1,0 +1,250 @@
+[
+  {
+    "arxiv_id": "2606.07026v1",
+    "title": "A Novel Stripe-based RIS Optimization for UAV Communications and Sensing in Low-Altitude Wireless Networks",
+    "abstract": "Low-altitude wireless networks (LAWN) envision a reconfigurable 3D network capable of supporting mission-critical aerial operations. This paper presents a reconfigurable intelligent surface (RIS)-assisted LAWN to establish a reliable communication with an unmanned aerial vehicle (UAV) across varying wireless channel conditions and signal blockages. A low complexity stripe-based RIS phase shift optimization framework is proposed to simultaneously enhance communication reliability and provide passive sensing capability for UAV tracking under 3D mobility. Unlike high-complexity optimization approaches, the proposed method leverages the inherent structural phase-gradient of the RIS adjacent elements to significantly reduce the search space for calculating and updating the RIS configuration as the UAV moves. The analysis and simulation results demonstrate that the proposed framework outperforms conventional benchmarks in convergence speed and computational efficiency, while maintaining robust, high signal-to-noise-ratio (SNR) connectivity even in the presence of phase estimation errors and low SNR regimes. In addition, the measurement experiments using a real RIS prototype in an outdoor campus environment are performed to demonstrate the practical viability of the proposed approach.",
+    "authors": [
+      "Burak Ahmet Celebi",
+      "Sefa Kayraklik",
+      "Onur Salan",
+      "Ibrahim Hokelek",
+      "Ali Emre Pusane",
+      "Ali Gorcin"
+    ],
+    "published": "2026-06-05T08:16:00+00:00",
+    "updated": "2026-06-05T08:16:00+00:00",
+    "categories": [
+      "eess.SP"
+    ],
+    "primary_category": "eess.SP",
+    "pdf_url": "https://arxiv.org/pdf/2606.07026v1",
+    "comment": "13 Pages, 14 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.06239v1",
+    "title": "Foundation Models for Wireless Communications: From PHY Intelligence to Network Autonomy",
+    "abstract": "6G networks will introduce unprecedented complexity, which calls for a paradigm shift in network optimization and management. Artificial intelligence (AI)-based solutions, especially those enabled by the recently developed foundation models, have been recognized as promising candidates. Foundation models are large-scale AI models with general-purpose feature extraction capabilities, and once trained on massive amounts of data, they can be adapted to solve a wide range of downstream tasks, either in a zero-shot manner or with few-shot fine-tuning. This article provides a comprehensive overview of how foundation models are reshaping physical-layer processing and wireless resource management across three progressive paradigms. First, we examine the adaptation of off-the-shelf pre-trained foundation models to various wireless tasks. Second, we explore wireless-native foundation models, built from scratch on wireless data to bridge cross-domain modality gaps and capture universal wireless-domain physical characteristics. Third, we highlight agentic foundation models, which elevate static data processing into autonomous, reasoning-driven network orchestration. Furthermore, we discuss the impact of applying foundation models to emerging 6G frontiers, including integrated sensing and communications (ISAC), new multiple-input multiple-output (MIMO) architectures, semantic communications, and system-level network autonomy. Finally, we identify critical open challenges and opportunities, charting a promising path toward fully intelligent and adaptive wireless networks.",
+    "authors": [
+      "Le Liang",
+      "Jiajia Guo",
+      "Jun Zhang",
+      "Chan-Byoung Chae",
+      "Lu Lu",
+      "Shugong Xu",
+      "Octavia A. Dobre",
+      "Shi Jin",
+      "Geoffrey Ye Li"
+    ],
+    "published": "2026-06-04T14:45:06+00:00",
+    "updated": "2026-06-04T14:45:06+00:00",
+    "categories": [
+      "eess.SP"
+    ],
+    "primary_category": "eess.SP",
+    "pdf_url": "https://arxiv.org/pdf/2606.06239v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.06075v1",
+    "title": "Toward Mobile and Converged Backhaul: The Promise of Wireless Access and Backhaul",
+    "abstract": "Wireless Access and Backhaul (WAB) is emerging as a key enabler for flexible and cost-efficient 5G deployments, offering a modular architecture that decouples access and backhaul while supporting multi-technology and mobile backhaul links. This article introduces the WAB framework standardized in 3GPP Release 19, outlining its architecture and operational principles. A practical implementation built with commercial hardware and open-source software demonstrates the feasibility and efficiency of WAB systems. We further explore four representative application scenarios - ranging from on-demand coverage to mobile Software-Defined Wide Area Network (SD-WAN) connectivity - and discuss the technical challenges that must be addressed for large-scale adoption. These insights highlight WAB as a promising foundation for 5G-Advanced and a stepping stone toward future 6G networks.",
+    "authors": [
+      "Chiara Rubaltelli",
+      "Marcello Morini",
+      "Eugenio Moro",
+      "Ilario Filippini",
+      "Antonio Capone"
+    ],
+    "published": "2026-06-04T12:12:39+00:00",
+    "updated": "2026-06-04T12:12:39+00:00",
+    "categories": [
+      "cs.NI"
+    ],
+    "primary_category": "cs.NI",
+    "pdf_url": "https://arxiv.org/pdf/2606.06075v1",
+    "comment": "Accepted for publication to IEEE Communications Magazine",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.05589v1",
+    "title": "3D Spherical Fluid Antennas for Spatially Reconfigurable Communications",
+    "abstract": "As sixth-generation (6G) wireless systems evolve toward higher frequency bands, large-scale antenna arrays, and intelligent interaction with the wireless environment, conventional fixed-position antennas (FPAs) are increasingly constrained by limited spatial degrees of freedom and insufficient hardware-level adaptability. Fluid antenna systems (FAS) provide new physical-layer flexibility by dynamically reconfiguring antenna ports, geometries, and radiation characteristics. However, existing studies have mainly focused on one- or two-dimensional apertures, leaving the spatial reconfigurability required for complex three-dimensional (3D) propagation environments insufficiently exploited. In this article, we present a 3D spherical fluid antenna system (3D SFAS) architecture for flexible spatially reconfigurable communications. By activating radiating elements in different spherical regions, 3D SFAS realizes array-level spatial reconfiguration through flexible region switching. Within the selected regions, element-level reconfiguration further adjusts the effective aperture size, array topology, and radiation characteristics. This joint framework enables flexible beamforming, concurrent multi-region transmission, blockage-adaptive aperture switching, effective-aperture reconfiguration, and high-resolution 3D aperture control. We also discuss its potential applications in space-air-ground integrated networks, high-mobility communications, integrated sensing and communication systems, and emergency communications. Numerical results demonstrate the potential of 3D SFAS to improve wireless communication performance through flexible spatial reconfiguration. Overall, 3D SFAS extends FAS design beyond 2D position switching toward comprehensive 3D spatial reconfigurability.",
+    "authors": [
+      "Wenchi Cheng",
+      "Hongyun Jin",
+      "Zhuohui Yao"
+    ],
+    "published": "2026-06-04T02:11:46+00:00",
+    "updated": "2026-06-04T02:11:46+00:00",
+    "categories": [
+      "eess.SP"
+    ],
+    "primary_category": "eess.SP",
+    "pdf_url": "https://arxiv.org/pdf/2606.05589v1",
+    "comment": "7 pages",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.05076v1",
+    "title": "Bridging High-Level Intent and Network Execution: Detecting Violations and Intent Drift Through Low-Level Traffic Analysis",
+    "abstract": "Intent-Based Networking (IBN) structures a core management pillar for autonomous 6G networks by translating high-level administrative goals into autonomous configurations, yet a critical validation gap persists between declarative intent and data-plane execution. This paper investigates this gap by formalizing low-level flow headers into standardized 7-tuple vectors, establishing an Internal Low-Level Intent (ILI) telemetry interface. Leveraging an empirical dataset of 100.91 million flow records from a distributed honeynet, we evaluate three administrative policy regimes (Strict, Balanced, and Permissive) across two metrics: Policy Violations ($V$) and Intent Drift ($D$). Our results expose a distinct Compliance Paradox where widening policy permissiveness systematically suppresses violation counts, yet underlying operational intent drift remains mostly invariant. This demonstrates that conventional, violation-centric tracking are unreliable. Furthermore, an empirical case study show that ILI metrics structural violations can inform closed-loop orchestrators to dynamically recalculate and enforce low-level rules that maintain high-level operational intent.",
+    "authors": [
+      "Tonia Haikal",
+      "Shereen Ismail",
+      "Eman Hammad"
+    ],
+    "published": "2026-06-03T16:34:45+00:00",
+    "updated": "2026-06-03T16:34:45+00:00",
+    "categories": [
+      "cs.NI"
+    ],
+    "primary_category": "cs.NI",
+    "pdf_url": "https://arxiv.org/pdf/2606.05076v1",
+    "comment": "7 pages, 9 figures. Accepted for publication in the 2026 IEEE 7th World AI IoT Congress (AIIoT 2026)",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.05012v1",
+    "title": "COSMO: O-RAN-Based Service Management and Orchestration for Cross-Technology Multi-Tenant Radio Access Networks",
+    "abstract": "The evolution toward 6G networks envisions a heterogeneous Radio Access Network (RAN) comprising diverse access technologies, such as private 5G, public 4G/5G, and Wi-Fi, managed by multiple stakeholders. While considerable research effort has been devoted to O-RAN-based frameworks enabling rApp and xApp implementation and validation, few works provide integrated support for cross-technology RAN orchestration, end-to-end multi-tenancy, and a unified subset of SMO functionalities, including Non-RT RIC components. This paper introduces COSMO, a novel RAN Service Management and Orchestration platform designed to support heterogeneous 3GPP (5G NR, LTE) and non-3GPP (Wi-Fi) access networks. COSMO enables cross-technology multi-tenancy, defined as the capability to allow multiple tenants to dynamically share heterogeneous RAN resources with explicit resource allocation guarantees based on Service Level Agreements (SLAs). This is achieved through management primitives that support flexible and on-demand resource allocation. Additionally, the platform includes a cross-technology Non-Real-Time RAN Intelligent Controller (Non-RT RIC) that enables the development of intelligent rApps for closed-loop control and network orchestration. Beyond its architectural design, COSMO improves resource utilization and operational flexibility through unified orchestration of heterogeneous multi-tenant RAN resources. Through prototyping and benchmarking, we demonstrate the effectiveness of COSMO in resource allocation, SLA enforcement, and scalability. In our prototype, the SLA-based rApp reduces SLA violation from approximately 21% to below 10% under dynamic traffic conditions in a heterogeneous RAN deployment including 5G, 4G, and Wi-Fi access networks. Our results confirm that COSMO offers an efficient solution for managing and orchestrating future multi-tenant cross-technology RAN environments.",
+    "authors": [
+      "M. Catalan-Cid",
+      "J. J. Aleixendri",
+      "J. Pueyo",
+      "P. Tomas",
+      "D. Camps-Mur"
+    ],
+    "published": "2026-06-03T15:31:58+00:00",
+    "updated": "2026-06-03T15:31:58+00:00",
+    "categories": [
+      "cs.NI"
+    ],
+    "primary_category": "cs.NI",
+    "pdf_url": "https://arxiv.org/pdf/2606.05012v1",
+    "comment": "18 pages",
+    "journal_ref": "IEEE Transactions on Network and Service Management, 2026",
+    "doi": "10.1109/TNSM.2026.3695361",
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.04849v1",
+    "title": "Dynamic FDD for Spectrum Sharing in Non-Terrestrial Networks",
+    "abstract": "Future 6G networks are envisioned to integrate low Earth orbit satellite mega-constellations to enable seamless global connectivity, particularly in underserved and remote areas. However, the deployment of dense mega-constellations introduces interference among satellites operating over shared frequency bands. This represents a rather new setup for studying spectrum sharing, which exacerbates the limited flexibility of conventional FDD systems based on fixed bands for downlink and uplink transmissions. We address this spectrum-sharing problem and propose dynamic re-assignment of FDD bands for improved interference management in dense deployments, as well as evaluate the performance gain of this approach. To this end, we formulate a joint optimization problem that incorporates dynamic band assignment, user scheduling, and power allocation in both directions. This non-convex mixed integer problem is solved using a combination of equivalence transforms, alternating optimization, and state-of-the-art industrial-grade mixed integer solvers. Numerical results demonstrate that the proposed approach of dynamic FDD band assignment significantly enhances system performance over conventional FDD, achieving up to 30\\% improvement in throughput in dense deployments.",
+    "authors": [
+      "Sourav Mukherjee",
+      "Bho Matthiesen",
+      "Armin Dekorsy",
+      "Petar Popovski"
+    ],
+    "published": "2026-06-03T13:16:00+00:00",
+    "updated": "2026-06-03T13:16:00+00:00",
+    "categories": [
+      "cs.IT",
+      "eess.SP"
+    ],
+    "primary_category": "cs.IT",
+    "pdf_url": "https://arxiv.org/pdf/2606.04849v1",
+    "comment": "Submitted to IEEE for possible publication. The associated code for reproducibility with DOI is available at: https://doi.org/10.5281/zenodo.20307458",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.03912v1",
+    "title": "Sparse Activation for Sustainable Cell-Free Massive MIMO Networks: Less is More",
+    "abstract": "Motivated by the vision of making sixth-generation (6G) networks sustainable, we study the sparse antenna/array activation problems in uplink cell-free massive multiple-input multiple-output (CF mMIMO) networks. We first develop an antenna-level optimal bilinear equalizer (OBE) weighting framework, in which each access point-user equipment (AP-UE) pair is assigned a matrix-valued long-term weight to shape the contribution of individual antenna elements, thereby generalizing the conventional large-scale fading decoding (LSFD) strategy from scalar coefficients to antenna-element-aware weighting. Building on this structure, we formulate sparse antenna activation as structured sparsity-inducing mean square error (MSE) minimization problems, and design four activation schemes at two granularities: antenna-level and array-level, each with UE-specific and network-wide (all-UEs) variants. The resulting convex problems are solved efficiently via the proximal method with closed-form group-wise updates, while the network-wide schemes are modeled through hierarchical sparsity and handled by a tree-structured proximal operator. Numerical results under correlated Rician channels and a detailed power consumption model demonstrate that the OBE weighting scheme consistently improves spectral efficiency over the LSFD, with gains increasing with the number of antennas. Meanwhile, the studied sparse activation schemes can achieve substantial energy efficiency improvement and power reduction with controllable spectral efficiency loss.",
+    "authors": [
+      "Zhe Wang",
+      "Shuaifei Chen",
+      "Emil Björnson"
+    ],
+    "published": "2026-06-02T17:07:12+00:00",
+    "updated": "2026-06-02T17:07:12+00:00",
+    "categories": [
+      "cs.IT",
+      "eess.SP"
+    ],
+    "primary_category": "cs.IT",
+    "pdf_url": "https://arxiv.org/pdf/2606.03912v1",
+    "comment": "16 pages, 10 figures",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.02193v1",
+    "title": "Rotatable Antenna-Enabled Satellite Communication: Joint Design of Boresight Alignment and Beam Tracking",
+    "abstract": "Low Earth orbit (LEO) satellite links experience rapid angular variation due to high orbital velocities, which causes severe beam misalignment and array gain degradation under conventional fixed-antenna architectures. In this letter, we propose a rotatable antenna (RA)-enabled LEO communication framework, where RA arrays are deployed at both the satellite and the ground node (GN) to exploit antenna boresight reconfiguration as an additional spatial degree-of-freedom (DoF) for maintaining directional alignment under high mobility. By leveraging the rank-one line-of-sight (LoS) channel structure inherent to satellite links, we derive closed-form solutions for the joint design of the transmit/receive beamforming and antenna boresight directions, revealing that optimal performance can be achieved via decoupled alignment across antennas with low computational complexity. To enable practical operation under dynamic conditions, we further develop a channel estimation and beam tracking protocol that exploits the predictable satellite orbit to continuously update boresight directions with low training overhead. Simulation results demonstrate that the proposed RA-enabled design significantly outperforms fixed and random boresight baselines in terms of achievable rate and robustness to angular variations, highlighting the effectiveness of rotational spatial reconfiguration in high-mobility satellite communications.",
+    "authors": [
+      "Tiantian Ma",
+      "Beixiong Zheng",
+      "Changsheng You",
+      "Ruiqi Liu",
+      "Robert Schober"
+    ],
+    "published": "2026-06-01T12:48:43+00:00",
+    "updated": "2026-06-01T12:48:43+00:00",
+    "categories": [
+      "cs.IT"
+    ],
+    "primary_category": "cs.IT",
+    "pdf_url": "https://arxiv.org/pdf/2606.02193v1",
+    "comment": "This work has been submitted to the IEEE for possible publication",
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  },
+  {
+    "arxiv_id": "2606.02124v1",
+    "title": "Statistically Robust Resource Block Allocation for Satellite Communications",
+    "abstract": "It is critical to dimension (accurately estimate capacity of) a satellite system prior to deployment, as it is very expensive to reconfigure launched satellite systems that fail to meet demand or that waste capacity. The fundamental requirement is a dimensioning rule for resource blocks (RBs) given a satellite footprint and a target overload probability (target Quality-of-Service). The rule must be robust to the spatial covariance structure of signal attenuation, which is generally unknown both at the time of pre-deployment dimensioning and afterwards. Existing approaches address parts of this problem, but there does not yet exist a footprint-level RB dimensioning rule for the satellite context. We develop such a rule: starting with a Gaussian attenuation field that induces a covariance structure inspired by classical work on spatial covariance of attenuation, we sample users at random along with their field-based attenuation values, and estimate aggregate RB demand for a target overload probability. We do this in two complementary ways: a Monte Carlo route that gives a simulation-derived RB budget for a given target overload probability, and a concentration route that gives a conservative analytic upper bound on the target overload probability for a given RB budget (such as the one obtained through simulation). Taken together, these complementary approaches give a principled way to dimension RBs for a satellite footprint under spatially correlated attenuation.",
+    "authors": [
+      "Chaitanya Manapragada",
+      "Laurent Decreusefond",
+      "Philippe Martins"
+    ],
+    "published": "2026-06-01T11:53:16+00:00",
+    "updated": "2026-06-01T11:53:16+00:00",
+    "categories": [
+      "cs.NI"
+    ],
+    "primary_category": "cs.NI",
+    "pdf_url": "https://arxiv.org/pdf/2606.02124v1",
+    "comment": null,
+    "journal_ref": null,
+    "doi": null,
+    "introduction_last_paragraph": null,
+    "conclusion_text": null,
+    "has_html_version": false
+  }
+]

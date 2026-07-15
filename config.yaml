@@ -1,0 +1,75 @@
+# ===========================================
+# AI 辅助自动化文献综述系统 - 配置文件
+# ===========================================
+
+# --- 选题 ---
+topic: "Retrieval-Augmented Generation for Large Language Models"
+
+# --- arXiv 搜索参数 ---
+arxiv:
+  # 搜索关键词（每个子列表的 term 用 OR 连接，不同子列表的结果合并）
+  search_terms:
+    - "retrieval augmented generation"
+    - "retrieval augmented language model"
+    - "dense passage retrieval"
+    - "knowledge retrieval generation"
+    - "RAG for knowledge intensive"
+    - "retrieval augmented large language model"
+    - "retrieval enhanced generation"
+    - "graph retrieval augmented generation"
+    - "agentic retrieval augmented generation"
+  # arXiv 分类（留空则不限）
+  categories:
+    - "cs.CL"   # Computation and Language
+    - "cs.IR"   # Information Retrieval
+    - "cs.AI"   # Artificial Intelligence
+    - "cs.LG"   # Machine Learning
+  # 时间范围（年）
+  years_back: 2
+  # 每次 API 请求最大返回数（单次上限约 100）
+  batch_size: 80
+  # 请求间隔（秒），遵守 arXiv API 速率限制
+  request_delay: 4.0
+
+# --- 输出路径 ---
+output:
+  raw_papers: "data/papers_raw.json"
+  paper_cards: "data/paper_cards.jsonl"
+  taxonomy: "output/taxonomy.md"
+  comparison_table: "output/comparison_table.csv"
+  weekly_digest: "output/weekly_digest.md"
+  log_dir: "logs"
+
+# --- 增量更新 ---
+incremental:
+  # 上次抓取时间戳文件
+  last_fetch_file: "data/.last_fetch"
+  # 增量模式回看天数（默认 7 天，即每周抓取最新一周的论文）
+  lookback_days: 7
+  # 自动追加模式：true=合并到已有数据，false=覆盖
+  auto_merge: true
+
+# --- HTML 全文抓取（提取 Introduction / Conclusion）---
+html_fetch:
+  # 是否启用 HTML 章节提取（需联网访问 arxiv.org/html/）
+  enabled: false
+  # 单次 run 最多抓取多少篇 HTML（避免请求过多）
+  max_papers_per_run: 30
+  # HTTP 请求超时时间（秒）
+  timeout: 15
+  # 请求间隔（秒），礼貌访问
+  request_delay: 2.0
+  # 只对新抓取的论文提取 HTML（true），还是对所有论文（false）
+  new_papers_only: true
+
+# --- 网络代理（不需代理时留空即可）---
+proxy:
+  http: ""
+  https: ""
+
+# --- Mock 模式（离线测试用）---
+mock:
+  # true=离线模拟数据；false=真实 arXiv API 抓取
+  enabled: false
+  # 模拟论文数量
+  paper_count: 25

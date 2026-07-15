@@ -1,0 +1,58 @@
+topic: 'Advances in Optical Communications: A Year in Review'
+arxiv:
+  search_terms:
+  - optical communication
+  - fiber optics
+  - free-space optical communication
+  - visible light communication
+  - optical wireless communication
+  - LiFi
+  - coherent optical transmission
+  - optical network optimization
+  - photonic integrated circuits
+  - optical signal processing
+  categories:
+  - physics.optics
+  - eess.SP
+  - cs.IT
+  - cs.NI
+  target_papers: 120
+  years_back: 2
+  batch_size: 80
+  request_delay: 4.0
+output:
+  raw_papers: data/papers_raw.json
+  paper_cards: data/paper_cards.jsonl
+  taxonomy: output/taxonomy.md
+  comparison_table: output/comparison_table.csv
+  weekly_digest: output/weekly_digest.md
+  log_dir: logs
+  db_path: database/papers.db
+  outputs_dir: outputs
+incremental:
+  last_fetch_file: data/.last_fetch
+  lookback_days: 365
+  auto_merge: true
+html_fetch:
+  enabled: false
+  max_papers_per_run: 30
+  timeout: 15
+  request_delay: 2.0
+  new_papers_only: true
+proxy:
+  http: ''
+  https: ''
+mock:
+  enabled: false
+  paper_count: 25
+project:
+  slug: survey-4
+  name: 光通信年度综述
+  created_at: '2026-06-07T22:33:50.934031+00:00'
+  updated_at: '2026-06-08T07:04:00+00:00'
+automation:
+  enabled: false
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-v4-flash

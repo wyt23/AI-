@@ -1,0 +1,57 @@
+topic: Advances in Fiber Optic Communications
+arxiv:
+  search_terms:
+  - optical fiber communication
+  - fiber optic communication
+  - optical fiber network
+  - optical communication systems
+  - fiber optic transmission
+  - wavelength division multiplexing
+  - optical fiber sensors
+  - fiber optic cable
+  - coherent optical communication
+  categories:
+  - physics.optics
+  - eess.SP
+  - cs.IT
+  - cs.NI
+  years_back: 2
+  batch_size: 80
+  request_delay: 4.0
+  target_papers: 10
+output:
+  raw_papers: data/papers_raw.json
+  paper_cards: data/paper_cards.jsonl
+  taxonomy: output/taxonomy.md
+  comparison_table: output/comparison_table.csv
+  weekly_digest: output/weekly_digest.md
+  log_dir: logs
+  db_path: database/papers.db
+  outputs_dir: outputs
+incremental:
+  last_fetch_file: data/.last_fetch
+  lookback_days: 365
+  auto_merge: true
+html_fetch:
+  enabled: false
+  max_papers_per_run: 30
+  timeout: 15
+  request_delay: 2.0
+  new_papers_only: true
+proxy:
+  http: ''
+  https: ''
+mock:
+  enabled: false
+  paper_count: 25
+project:
+  slug: fiber-optic-communications
+  name: Fiber Optic Communications
+  created_at: '2026-07-04T03:46:56.927671+00:00'
+  updated_at: '2026-07-04T03:46:56.948519+00:00'
+automation:
+  enabled: false
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-v4-flash

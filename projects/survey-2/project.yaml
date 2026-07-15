@@ -1,0 +1,57 @@
+topic: 'Multimodal Embodied Intelligence: A Survey'
+arxiv:
+  search_terms:
+  - multimodal embodied intelligence
+  - embodied AI
+  - multimodal learning robotics
+  - vision language action
+  - embodied multimodal
+  - robotic manipulation multimodal
+  - grounded language learning
+  - multimodal perception robotics
+  - interactive perception
+  - embodied reasoning
+  categories:
+  - cs.AI
+  - cs.CV
+  - cs.MM
+  - cs.LG
+  years_back: 2
+  batch_size: 80
+  request_delay: 4.0
+output:
+  raw_papers: data/papers_raw.json
+  paper_cards: data/paper_cards.jsonl
+  taxonomy: output/taxonomy.md
+  comparison_table: output/comparison_table.csv
+  weekly_digest: output/weekly_digest.md
+  log_dir: logs
+  db_path: database/papers.db
+  outputs_dir: outputs
+incremental:
+  last_fetch_file: data/.last_fetch
+  lookback_days: 90
+  auto_merge: true
+html_fetch:
+  enabled: false
+  max_papers_per_run: 30
+  timeout: 15
+  request_delay: 2.0
+  new_papers_only: true
+proxy:
+  http: ''
+  https: ''
+mock:
+  enabled: false
+  paper_count: 25
+project:
+  slug: survey-2
+  name: 多模态具身智能综述
+  created_at: '2026-06-07T19:01:06.725552+00:00'
+  updated_at: '2026-06-07T19:10:28.238455+00:00'
+automation:
+  enabled: false
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-v4-flash
